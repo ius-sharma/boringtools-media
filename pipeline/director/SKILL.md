@@ -306,7 +306,15 @@ Quick tests: **3-second test** (show only the first 3 s: does it make you want t
 ## 14. Using this in the BoringTools pipeline
 
 The render kit lives in the boringtools-media repo under `pipeline/` (read `pipeline/PIPELINE.md`). Map this skill onto it:
-- Voice: ElevenLabs, word timestamps from the generation drive every beat-sheet start time.
+- Voice: ElevenLabs `eleven_v4`, generations_count 1, never retry. Editor's pick for brand reels: female, sultry/seductive
+  but brand-safe: **Sloane** (`BAMYoBHLZM7lJgJAmFz0`) with a `[sultry]` tag. Avoid voices labelled erotic.
+- Sultry voices read slowly (118 words → 51.5 s raw). Fix without regenerating: shorten every pause to 0.14 s
+  (silence detection), then `atempo` ≤ 1.12. Beyond ~1.15× the voice loses its feel; cut words instead next time
+  (for this voice ≈ 100-105 words per 40 s).
+- ElevenLabs word timestamps drift (up to ~0.5 s). Re-time words from the real audio: detect silences, map each
+  phrase to its speech span, place words inside it by their relative ElevenLabs timing (see `brand_passwords_words.json`).
+- Render with `light.LightReel` (paper background, scene push + blur exits), bed from `sfx.build()`, mix with `kit/mixmux.sh`
+  (≈ -15 LUFS, -1.5 dBTP). Reference build: `reels/reel_brand_passwords.py` + `reels/audio_brand_passwords.py`.
 - Hero numbers → `light.hero_number()` (centred, dashed guide box, label below); word-by-word lines → `word_line()`; tool name → `type_pill()`;
   UI shots → `shot()` / `shot10()` with tight crops from the screenshot map; colour flip → `light_scene()`; close → `end_card()`.
 - Series ident → `pipeline/kit/series_card.py`, unchanged.
@@ -416,4 +424,5 @@ Format: `- [YYYY-MM-DD, <reel>] <rule>`
   around the real result (₹1,000/₹180, $1,410.00, 44/176/132/44). Names go underneath as plain bold text, not buttons.
 - [2026-12-11, brand-passwords, frames v2] End card: the share line ("Send this to someone…") is its own block at the bottom,
   clearly separated from the brand/button block, with its own small icon and the callback words in the serif accent.
+- [2026-12-11, brand-passwords] Voice: female, sultry/seductive, brand-safe (Sloane). The male "Adam Stone" take was replaced.
 - [2026-12-11, brand-signup] Any "fake" UI used as a villain (popups, forms) is plain and unbranded, never a look-alike of a real company.

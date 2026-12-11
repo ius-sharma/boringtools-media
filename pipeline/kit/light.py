@@ -125,7 +125,7 @@ def _ease_count(x):
 
 
 def hero_number(L, t, val, t0, t1, label=None, cy=860, size=300, fmt="{:,}", label_t=None, out=None,
-                col=ACCENT, label_size=78, pad=(70, 30), box_t=None, box_dur=0.9, framed=True):
+                col=ACCENT, label_size=78, pad=(70, 30), box_t=None, box_dur=0.9, framed=True, start=0):
     """Big number centred on screen inside the animated dashed guide box.
     - Box: one vertex at the centre splits into 4 corners (from box_t, default t0-0.3, box_dur 0.9 s: give it time, never < 0.7 s); the number is
       revealed inside the box as it grows.
@@ -150,15 +150,19 @@ def hero_number(L, t, val, t0, t1, label=None, cy=860, size=300, fmt="{:,}", lab
         if t < bt:
             return
     # slot-style count
-    v = val * _ease_count(prog(t, t0, t1))
-    c = int(v); f = v - c
-    if c >= val:
-        c, f = val, 0.0
+    v = start + (val - start) * _ease_count(prog(t, t0, t1))
+    up = val >= start
+    if up:
+        c = int(v); f = v - c; nxt = c + 1
+        if c >= val: c, f = val, 0.0
+    else:
+        c = int(np.ceil(v)); f = c - v; nxt = c - 1
+        if c <= val: c, f = val, 0.0
     S = (box[3] - box[1]) * 0.95                        # slide distance = box height
     ty = cy - size * 0.115
     tmp = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    for value, dy in ((c, -f * S), (c + 1, (1 - f) * S)):
-        if value > val or abs(dy) >= S:
+    for value, dy in ((c, -f * S), (nxt, (1 - f) * S)):
+        if (up and value > val) or (not up and value < val) or abs(dy) >= S:
             continue
         q = abs(dy) / S                                 # 0 at the centre, 1 at the box edge
         stext(tmp, fmt.format(value), 540, ty + dy, size, col, "InterDisplay-Black.otf",
@@ -239,9 +243,83 @@ def cursor(L, x, y, s=1.3, alpha=1.0, click=0.0):
     """Small arrow cursor with its tip at (x, y). click 0..1 shows a ripple ring at the tip."""
     if alpha <= 0:
         return
-    if click > 0:
-        d = ImageDraw.Draw(L)
+    if 0 < click < 1:   # ripple drawn on its own layer, then composited (never punches holes in what's below)
+        R = Image.new("RGBA", (W, H), (0, 0, 0, 0))
         r = 20 + 50 * click
-        d.ellipse((x - r, y - r, x + r, y + r), outline=(234, 88, 12, int(200 * (1 - click))), width=5)
+        ImageDraw.Draw(R).ellipse((x - r, y - r, x + r, y + r), outline=(234, 88, 12, int(200 * (1 - click))), width=5)
+        L.alpha_composite(R)
     im = _cursor_img(s)
     L.alpha_composite(im if alpha >= 1 else scene_xform(im, alpha=alpha), (int(x - 20), int(y - 20)))
+
+
+# ---------- word-by-word line with shadow (light style) ----------
+def swords(L, words, t, cx, cy, size, fname="InterDisplay-Bold.otf", color=INK, gap=0.28, styles=None, out=None, dur=0.34):
+    """Words reveal one by one in sync with the voice (blur-in + rise), each with the house shadow.
+    words: [(text, start_time)], styles: {index: (fname, size, color)}, out: (t0, t1) blur-out."""
+    styles = styles or {}
+    specs = []
+    for i, (w, ts) in enumerate(words):
+        fn, sz, col = styles.get(i, (fname, size, color))
+        specs.append((w, ts, fn, sz, col, text_w(w, fn, sz)))
+    space = size * gap
+    total = sum(s[5] for s in specs) + space * (len(specs) - 1)
+    x = cx - total / 2
+    ko, kb, ky = 1.0, 0.0, 0.0
+    if out:
+        po = eio(prog(t, *out)); ko, kb, ky = 1 - po, 16 * po, -26 * po
+    for w, ts, fn, sz, col, wl in specs:
+        p = eo(prog(t, ts, ts + dur))
+        if p > 0 and ko > 0:
+            stext(L, w, x + wl / 2, cy + (1 - p) * 24 + ky + (size - sz) * 0.33, sz, col, fn,
+                  alpha=p * ko, blur=(1 - p) * 12 + kb, scale=lerp(0.93, 1, p))
+        x += wl + space
+
+
+_CUR = None
+
+
+def _frame_cur(fi):
+    return _CUR.frame(fi)
+
+
+class LightReel:
+    """Reel renderer on the paper background. scenes: [(fn(t, L), start, end)].
+    Each scene gets a gentle 2.5% push while on screen and leaves with blur + scale + fade (0.4 s)."""
+    def __init__(s, scenes, dur, nopush=()):
+        s.scenes, s.dur, s.nopush, s.N = scenes, dur, nopush, int(dur * FPS)
+
+    def frame(s, fi):
+        t = fi / FPS
+        layers = []
+        for fn, a, b in s.scenes:
+            if not (a - 0.01 <= t <= b + 0.42):
+                continue
+            Lr = Image.new("RGBA", (W, H), (0, 0, 0, 0)); fn(t, Lr)
+            x = eio(prog(t, b - 0.02, b + 0.4))
+            push = 1.0 if fn in s.nopush else 1 + 0.025 * prog(t, a, b)
+            if x > 0 or push > 1.001:
+                Lr = scene_xform(Lr, scale=push + 0.1 * x, blur=20 * x, alpha=1 - x)
+            layers.append(Lr)
+        return composite(background({'paper': 1}, fi), layers).tobytes()
+
+    def render(s, out):
+        ff = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
+                               "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "medium", "-crf", "18",
+                               "-pix_fmt", "yuv420p", out], stdin=subprocess.PIPE)
+        global _CUR
+        _CUR = s                      # workers are forked and read it; avoids pickling closures
+        with Pool(4) as pool:
+            for b in pool.imap(_frame_cur, range(s.N), chunksize=4):
+                ff.stdin.write(b)
+        ff.stdin.close(); ff.wait()
+
+    def stills(s, ts, out, w=270):
+        h = int(w * 16 / 9)
+        ims = [Image.frombytes("RGB", (W, H), s.frame(int(float(x) * FPS))).resize((w, h)) for x in ts]
+        sh = Image.new("RGB", (w * len(ims), h))
+        for i, im in enumerate(ims): sh.paste(im, (w * i, 0))
+        sh.save(out, quality=88)
+
+    def cli(s, name):
+        if sys.argv[1] == "stills": s.stills(sys.argv[2:], f"st_{name}.jpg")
+        else: s.render(sys.argv[2])

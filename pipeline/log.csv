@@ -1,0 +1,22 @@
+date,slot,name,tool,angle,hook_family,hook_line,views,reach,shares,saves,median_multiple,status
+2026-11-12,18:09,audiocutter-nov,Audio Cutter,needs one part of a long audio file,legacy,Need just one part of a long audio file?,79,70,0,0,1.72,posted
+2026-11-13,09:00,future-you-nov,,what would today-you tell past-you,legacy,"What would the ""you"" of today say to the ""you"" of...",28,21,0,0,0.61,posted
+2026-11-13,17:09,playlist-nov,YouTube Playlist Length,"started a playlist, how long will it take",legacy,"Ever started a YouTube playlist and wondered, ""How...",29,15,0,0,0.63,posted
+2026-11-14,09:00,pomodoro-nov,Pomodoro Timer,focus feels like a struggle,legacy,Focus shouldn't feel like a struggle.,447,340,0,1,9.72,posted
+2026-11-15,08:39,nosignup-nov,BoringTools (brand),tools that ask for signup and show ads,legacy,"Most online tools ask for a signup, show you ads...",318,245,0,0,6.91,posted
+2026-11-16,18:00,linkinbio-nov,BoringTools (brand),link in bio,legacy,Link in Bio,8,4,0,0,0.17,posted
+2026-11-17,22:04,image-nov,Image Compressor,"form says max 200 KB, photo is 4 MB",legacy,"Form says max 200 KB, but your photo is 4 MB?",127,113,0,1,2.76,posted
+2026-11-19,17:27,bgremove-nov,Background Remover,need to remove a photo background,legacy,Need to remove a photo background?,46,41,1,0,1.00,posted
+2026-11-20,16:30,qr-nov,QR Code Generator,free QR code expired in 7 days,legacy,"Made a ""free"" QR code and it expired in 7 days?",98,88,0,1,2.13,posted
+2026-12-06,19:30,cgpa,CGPA Target Planner,"CGPA 7.5, wants 8.5 by the end",number-first,CGPA 7.5 after 4 sems and you want 8.5 at the end?,19,13,0,0,0.41,posted
+2026-12-07,19:30,freelance,Freelancer Pricing Calculator,client offers 25k for a web app,number-first,"A client offers ₹25,000 for a web app. Do you take it?",50,42,2,0,1.09,posted
+2026-12-08,19:30,qr,QR Code Generator,"printed 500 flyers, QR broke",number-first,Printed 500 flyers last month and the QR code...,2,2,0,0,0.04,posted
+2026-12-08,23:00,attendance,Attendance Calculator,how many lectures you can still skip,number-first,44 lectures. That's how many you can still skip and stay at 75%.,28,19,0,0,0.61,posted
+2026-12-09,19:30,planets,Weight on Other Planets,"70 kg on Earth, 11.6 on the Moon",number-first,Weigh 70 kg on Earth? On the Moon you'd weigh 11.6,2,2,0,0,0.04,"posted (<48h at 11 Dec 09:15 IST, multiple provisional)"
+2026-12-10,19:30,handwriting,Text to Handwriting,hates own handwriting,question,Hate your handwriting? Same.,90,73,0,1,1.96,"posted (<48h at 11 Dec 09:15 IST, multiple provisional)"
+2026-12-11,12:30,gst,GST Calculator,bill grows after 18% GST,number-first,"₹1,180. That's what a ₹1,000 bill becomes after 18% GST.",,,,,,queued
+2026-12-11,18:00,pomodoro,Pomodoro Timer,only need to focus 25 minutes,number-first,25 minutes. That's all you have to focus for.,,,,,,queued
+2026-12-11,21:30,invoice,Invoice Generator,freelancer making invoices,number-first,1 minute. That's all a proper invoice should take.,,,,,,queued
+2026-12-12,12:30,image,Image Compressor,"12 MB photo, form says 2 MB",number-first,12 MB photo. The form says 2 MB max.,,,,,,queued
+2026-12-12,18:00,pdf,PDF Merger,PDFs never leave your laptop,number-first,Zero uploads. Your PDFs never leave your laptop.,,,,,,queued
+2026-12-12,21:30,planets2,Weight on Other Planets,70 kg on Earth vs Moon/Jupiter,number-first,"70 kg on Earth? On the Moon you'd weigh just 11.6. On Jupiter, almost 177.",,,,,,queued

@@ -6,7 +6,9 @@
    "url": "https://raw.githubusercontent.com/ius-sharma/boringtools-media/main/q/2026-12-11-1230-gst.mp4",
    "caption": "₹1,180. That's what a ₹1,000 bill becomes after 18% GST.\n\nThe GST alone is ₹180. Already have a total that includes GST? Switch the toggle and it splits it back for you. Or pick 5%, 12% or 28%.\n\nGST Calculator on BoringTools.\nFree, no signup. Link in bio, or boringtoolsai.com\n\nWhat's the last bill where the GST surprised you?\n\n#gst #gstcalculator #smallbusiness #freelancersindia #invoice #studentsofindia #freetools #boringtools",
    "due": "2026-12-11T12:30:00+05:30",
-   "made": "2026-12-09T12:33:45+05:30"
+   "made": "2026-12-09T12:33:45+05:30",
+   "hook_family": "number-first",
+   "angle": "bill grows after 18% GST"
   },
   {
    "name": "pomodoro",
@@ -14,7 +16,9 @@
    "url": "https://raw.githubusercontent.com/ius-sharma/boringtools-media/main/q/2026-12-11-1800-pomodoro.mp4",
    "caption": "25 minutes. That's all you have to focus for.\n\nThen a 5 minute break. After 4 rounds, take a long one. The Pomodoro Timer runs the rounds for you and keeps your daily streak going.\n\nPomodoro Timer on BoringTools.\nFree, no signup. Link in bio, or boringtoolsai.com\n\nHow many rounds can you do before checking your phone?\n\n#pomodoro #studytips #studywithme #examseason #productivity #btech #studentlife #freetools #boringtools",
    "due": "2026-12-11T18:00:00+05:30",
-   "made": "2026-12-09T12:33:45+05:30"
+   "made": "2026-12-09T12:33:45+05:30",
+   "hook_family": "number-first",
+   "angle": "only need to focus 25 minutes"
   },
   {
    "name": "invoice",
@@ -22,7 +26,9 @@
    "url": "https://raw.githubusercontent.com/ius-sharma/boringtools-media/main/q/2026-12-11-2130-invoice.mp4",
    "caption": "1 minute. That's all a proper invoice should take.\n\nAdd your client, items, quantity and tax, and the totals do themselves. Download a clean PDF or print it. Nothing gets sent to a server.\n\nInvoice Generator on BoringTools.\nFree, no signup. Link in bio, or boringtoolsai.com\n\nFreelancers, how are you making invoices right now?\n\n#invoice #freelancer #freelancersindia #smallbusiness #clientwork #designers #freetools #boringtools",
    "due": "2026-12-11T21:30:00+05:30",
-   "made": "2026-12-09T12:33:45+05:30"
+   "made": "2026-12-09T12:33:45+05:30",
+   "hook_family": "number-first",
+   "angle": "freelancer making invoices"
   },
   {
    "name": "image",
@@ -30,7 +36,9 @@
    "url": "https://raw.githubusercontent.com/ius-sharma/boringtools-media/main/q/2026-12-12-1230-image.mp4",
    "caption": "12 MB photo. The form says 2 MB max.\n\nDrop it into the Image Compressor, set the max size and quality, and download a lighter one. It keeps the aspect ratio, and JPEG or WebP save the most.\n\nImage Compressor on BoringTools.\nFree, no signup. Link in bio, or boringtoolsai.com\n\nWhich form made you compress a photo last? Admission, job or exam?\n\n#imagecompressor #compressimage #onlineforms #studentsofindia #jobapplication #photoediting #freetools #boringtools",
    "due": "2026-12-12T12:30:00+05:30",
-   "made": "2026-12-09T12:33:45+05:30"
+   "made": "2026-12-09T12:33:45+05:30",
+   "hook_family": "number-first",
+   "angle": "12 MB photo, form says 2 MB"
   },
   {
    "name": "pdf",
@@ -38,7 +46,9 @@
    "url": "https://raw.githubusercontent.com/ius-sharma/boringtools-media/main/q/2026-12-12-1800-pdf.mp4",
    "caption": "Zero uploads. Your PDFs never leave your laptop.\n\nMerge files, delete pages, rotate them and drag to reorder, all inside your browser. Then export one clean PDF.\n\nPDF Merger on BoringTools.\nFree, no signup. Link in bio, or boringtoolsai.com\n\nWhat do you merge PDFs for the most? Assignments, forms or work docs?\n\n#pdf #pdfmerger #mergepdf #assignments #studentsofindia #productivity #freetools #boringtools",
    "due": "2026-12-12T18:00:00+05:30",
-   "made": "2026-12-09T12:33:45+05:30"
+   "made": "2026-12-09T12:33:45+05:30",
+   "hook_family": "number-first",
+   "angle": "PDFs never leave your laptop"
   },
   {
    "name": "planets2",
@@ -46,7 +56,9 @@
    "url": "https://raw.githubusercontent.com/ius-sharma/boringtools-media/main/q/2026-12-12-2130-planets2.mp4",
    "caption": "70 kg on Earth? On the Moon you'd weigh just 11.6. On Jupiter, almost 177.\n\nYour mass stays the same everywhere. It's gravity that changes.\n\nTry your own weight on the Weight on Other Planets tool.\nFree, no signup. Link in bio, or boringtoolsai.com\n\nWhich planet would you move to for the lowest number? 😄\n\n#space #planets #physics #sciencefacts #funfacts #studentlife #freetools #boringtools",
    "due": "2026-12-12T21:30:00+05:30",
-   "made": "2026-12-09T12:33:45+05:30"
+   "made": "2026-12-09T12:33:45+05:30",
+   "hook_family": "number-first",
+   "angle": "70 kg on Earth vs Moon/Jupiter"
   }
  ]
 }

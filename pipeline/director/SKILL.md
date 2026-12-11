@@ -330,4 +330,7 @@ Format: `- [YYYY-MM-DD, <reel>] <rule>`
   (40 s ≈ 115-120 words). A 97-word script for 40 s was rejected as "too small".
 - [2026-12-11, brand-passwords] Hooks come from research on top-performing shorts (section 4), not just intuition.
   Approved: real stat + number counter + visual villain.
+- [2026-12-11, brand-passwords] Number counters always start from 0 and roll up to the real number.
+- [2026-12-11, brand-passwords] Series ident = text, not a full-screen card: BORING / BUT (white) / USEFUL (orange) inside a
+  dashed orange selection box with square corner handles, on the reel's own background (`kit/series_card.py`).
 - [2026-12-11, brand-signup] Any "fake" UI used as a villain (popups, forms) is plain and unbranded, never a look-alike of a real company.

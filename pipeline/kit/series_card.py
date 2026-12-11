@@ -16,44 +16,7 @@ _LINES = [("BORING BUT", 885, INK), ("USEFUL", 1015, ACCENT)]   # never more tha
 _SIZE = 116
 _FONT = "InterDisplay-Black.otf"
 _BOX = (170, 800, 910, 1100)          # x0, y0, x1, y1 of the dashed selection box
-_EXT = 90                             # how far each line runs past the corners
-_DASH, _GAP, _LW, _HANDLE = 20, 13, 4, 24
-_BOX_COL = (234, 88, 12)
-
-
-def _dashed(d, a, b, frac, col):
-    (ax, ay), (bx, by) = a, b
-    n = abs(bx - ax) + abs(by - ay)
-    ux, uy = (bx - ax) / n, (by - ay) / n
-    lim = n * frac
-    s = 0.0
-    while s < lim:
-        e = min(s + _DASH, lim)
-        d.line((ax + ux * s, ay + uy * s, ax + ux * e, ay + uy * e), fill=col, width=_LW)
-        s += _DASH + _GAP
-
-
-def _guides(L, frac, alpha):
-    """Four dashed guide lines, each running past the box corners by _EXT, drawn on from one end."""
-    x0, y0, x1, y1 = _BOX
-    E = _EXT
-    d = ImageDraw.Draw(L)
-    col = _BOX_COL + (int(255 * alpha),)
-    _dashed(d, (x0 - E, y0), (x1 + E, y0), frac, col)   # top, left -> right
-    _dashed(d, (x1, y0 - E), (x1, y1 + E), frac, col)   # right, top -> bottom
-    _dashed(d, (x1 + E, y1), (x0 - E, y1), frac, col)   # bottom, right -> left
-    _dashed(d, (x0, y1 + E), (x0, y0 - E), frac, col)   # left, bottom -> top
-
-
-def _handles(L, p, alpha):
-    if p <= 0:
-        return
-    x0, y0, x1, y1 = _BOX
-    h = _HANDLE * p
-    d = ImageDraw.Draw(L)
-    for cx, cy in ((x0, y0), (x1, y0), (x1, y1), (x0, y1)):
-        d.rectangle((cx - h / 2, cy - h / 2, cx + h / 2, cy + h / 2), fill=(255, 255, 255, int(255 * alpha)),
-                    outline=_BOX_COL + (int(255 * alpha),), width=4)
+_EXT = 90                             # how far each line runs past the corners (see light.guide_box)
 
 
 def series_card(L, t, t0):
@@ -61,8 +24,7 @@ def series_card(L, t, t0):
     a = min(eo(prog(t, t0, t0 + 0.12)), 1 - prog(t, t0 + SERIES_DUR - 0.18, t0 + SERIES_DUR))
     if a <= 0:
         return
-    _guides(L, eio(prog(t, t0, t0 + 0.45)), a)
-    _handles(L, eback(prog(t, t0 + 0.38, t0 + 0.62), 1.4), a)
+    guide_box(L, _BOX, eio(prog(t, t0, t0 + 0.45)), a, eback(prog(t, t0 + 0.38, t0 + 0.62), 1.4), _EXT)
     for i, (word, y, col) in enumerate(_LINES):
         p = eo(prog(t, t0 + 0.06 + 0.07 * i, t0 + 0.36 + 0.07 * i))
         if p > 0:

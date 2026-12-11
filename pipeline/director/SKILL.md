@@ -303,7 +303,7 @@ Quick tests: **3-second test** (show only the first 3 s: does it make you want t
 
 The render kit lives in the boringtools-media repo under `pipeline/` (read `pipeline/PIPELINE.md`). Map this skill onto it:
 - Voice: ElevenLabs, word timestamps from the generation drive every beat-sheet start time.
-- Hero numbers → `counter()`; word-by-word lines → `word_line()`; tool name → `type_pill()`;
+- Hero numbers → `light.hero_number()` (centred, dashed guide box, label below); word-by-word lines → `word_line()`; tool name → `type_pill()`;
   UI shots → `shot()` / `shot10()` with tight crops from the screenshot map; colour flip → `light_scene()`; close → `end_card()`.
 - Series ident → `pipeline/kit/series_card.py`, unchanged.
 - Stills: `python3 reel_<name>.py stills <times…>` → review against section 12 before `render`.
@@ -339,5 +339,7 @@ Format: `- [YYYY-MM-DD, <reel>] <rule>`
   drop shadow at 50% opacity, so it looks professional. No dark navy backgrounds for new reels.
 - [2026-12-11, brand-passwords] Shadow blur stays small (~3% of text size): a crisp lift, never a soft glow.
 - [2026-12-11, brand-passwords] Never put text in 3 lines; 2 lines max (e.g. ident = "BORING BUT" / "USEFUL",
-  hook = "The average person has" / "120 passwords."). Shrink the size or shorten the words instead.
+  hook = "120" / "passwords per person"). Shrink the size or shorten the words instead.
+- [2026-12-11, brand-passwords] Hero numbers: centred on screen, inside the same dashed guide box as the series ident,
+  with a one-line label underneath (`light.hero_number()`). Counts from 0, box sized to the final number.
 - [2026-12-11, brand-signup] Any "fake" UI used as a villain (popups, forms) is plain and unbranded, never a look-alike of a real company.

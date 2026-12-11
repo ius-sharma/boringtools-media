@@ -222,12 +222,16 @@ Soft shadows, not hard ones.
 | Move / zoom / camera | ease-in-out | 0.4-0.8 s |
 | Pop / emphasis | back-out, overshoot ≤ 10% | 0.3-0.4 s |
 | Scene transition | blur + scale + fade, or a match move | 0.3-0.5 s |
+| **Box / frame reveal** (guide box opening) | ease-out with ~15% overshoot | **0.8-1.0 s, never under 0.7 s** |
+| **Number count** (slot slide) | ease-out quart | 1.5-2 s |
 
 - **One hero motion at a time.** Max 2-3 things moving at once, and only one of them important.
 - **Stagger** grouped items by 40-80 ms. Never pop a whole paragraph at once.
 - **Continuity:** carry an element from one scene into the next (the number shrinks into the UI field, the pill becomes the button). Match moves feel premium; hard cuts on motion graphics feel cheap.
 - **Constant gentle life:** a 2-4% slow push on every scene so nothing is ever dead still.
 - Overshoot and bounce are spice. If everything bounces, nothing does.
+- **Give signature reveals time to breathe.** A reveal the viewer should *notice* (box opening, hero number, series ident)
+  is slower than ordinary entrances. Fast is for small supporting elements, not for the hero.
 - Nothing linear except counters' timing and type-on.
 - Motion blur or a short blur on fast moves; no jitter, no stutter (check with stills at close intervals).
 
@@ -310,7 +314,16 @@ The render kit lives in the boringtools-media repo under `pipeline/` (read `pipe
 - Brand (house style since 11 Dec 2026, `kit/light.py`): `paper` background (white, subtle gradient to ~10% black at the edges),
   ink text `(15,23,42)` / secondary `(71,85,105)`, deep-orange accent `(234,88,12)`, every text with a tight 50% drop shadow
   (`stext()`: blur ~3% of text size, not a glow), Inter / Inter Display. The old navy style is only for the reels made before this.
+- House style kit (`kit/light.py`), use these instead of hand-rolling:
+  | Need | Function |
+  |---|---|
+  | Background | `background({'paper': 1}, fi)` |
+  | Any text | `stext()` (ink / `INK2` / `ACCENT`, tight 50% shadow) |
+  | Hero number | `hero_number()` (centre vertex → 4-corner box 0.9 s, slot-slide count from 0, label below) |
+  | Any framed element | `grow_box()` + `clip_to()` (content revealed by the growing box) |
+  | Series ident | `series_card.series_scene(t_welcome)` |
 - Growth rules from the routine (mirror angle, hook families, two-exit close) sit on top of this skill; where they conflict, they win.
+  Exception set by the editor: the series ident runs ~1.6 s (G4 said ~1.2 s) so the box can open properly.
 
 ---
 
@@ -333,8 +346,9 @@ Format: `- [YYYY-MM-DD, <reel>] <rule>`
 - [2026-12-11, brand-passwords] Hooks come from research on top-performing shorts (section 4), not just intuition.
   Approved: real stat + number counter + visual villain.
 - [2026-12-11, brand-passwords] Number counters always start from 0 and roll up to the real number.
-- [2026-12-11, brand-passwords] Series ident = text, not a full-screen card: BORING / BUT (ink) / USEFUL (deep orange) inside a
-  dashed orange selection box whose lines run past the corners on every side, with square corner handles (`kit/series_card.py`).
+- [2026-12-11, brand-passwords] Series ident = text, not a full-screen card: "BORING BUT" (ink) / "USEFUL" (deep orange)
+  inside a dashed orange selection box whose lines run past the corners on every side, with square corner handles
+  (`kit/series_card.py`). Replaces the earlier 3-line BORING / BUT / USEFUL version.
 - [2026-12-11, brand-passwords] Colours: white background with a subtle gradient to ~10% black; dark text on top with a
   drop shadow at 50% opacity, so it looks professional. No dark navy backgrounds for new reels.
 - [2026-12-11, brand-passwords] Shadow blur stays small (~3% of text size): a crisp lift, never a soft glow.
@@ -348,4 +362,7 @@ Format: `- [YYYY-MM-DD, <reel>] <rule>`
 - [2026-12-11, brand-passwords] Box animation = one vertex at the centre splits into 4 vertices that travel to the 4 corners,
   dragging the dashed edges; guide lines extend past the corners after it opens (`light.grow_box()`). Text inside is
   revealed by the growing box (`light.clip_to()`), never popped in separately. Never draw the box from different start points.
+- [2026-12-11, brand-passwords] Give the box time to open: 0.8-1.0 s (hero number 0.9 s, series ident 0.8 s, ident on screen
+  ~1.6 s). A 0.45 s opening was rejected as too fast ("animation accha hi nahi lagega"). Start it ~0.3 s before frame 0
+  when it opens a reel, so frame 0 already shows the number.
 - [2026-12-11, brand-signup] Any "fake" UI used as a villain (popups, forms) is plain and unbranded, never a look-alike of a real company.

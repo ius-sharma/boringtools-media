@@ -125,9 +125,9 @@ def _ease_count(x):
 
 
 def hero_number(L, t, val, t0, t1, label=None, cy=860, size=300, fmt="{:,}", label_t=None, out=None,
-                col=ACCENT, label_size=78, pad=(70, 30), box_t=None):
+                col=ACCENT, label_size=78, pad=(70, 30), box_t=None, box_dur=0.9):
     """Big number centred on screen inside the animated dashed guide box.
-    - Box: one vertex at the centre splits into 4 corners (from box_t, default t0-0.3, 0.45 s); the number is
+    - Box: one vertex at the centre splits into 4 corners (from box_t, default t0-0.3, box_dur 0.9 s: give it time, never < 0.7 s); the number is
       revealed inside the box as it grows.
     - Count 0 -> val between t0 and t1, slot style: each new value slides up from the bottom of the box, blurred,
       and sharpens as it reaches the centre; the old value slides out through the top, blurring.
@@ -141,7 +141,7 @@ def hero_number(L, t, val, t0, t1, label=None, cy=860, size=300, fmt="{:,}", lab
     fw = text_w(final, "InterDisplay-Black.otf", size)
     ch = size * 0.73                                   # cap height of Inter Display Black
     box = (540 - fw / 2 - pad[0], cy - ch / 2 - pad[1] - 8, 540 + fw / 2 + pad[0], cy + ch / 2 + pad[1] - 8)
-    r = grow_box(L, box, prog(t, bt, bt + 0.45), k)
+    r = grow_box(L, box, prog(t, bt, bt + box_dur), k)
     if r is None:
         return
     # slot-style count

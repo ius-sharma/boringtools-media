@@ -3,7 +3,7 @@
 Identical on every reel so it is recognisable with sound off. Editor's design (11 Dec 2026):
 no full-screen card; two lines BORING BUT (ink) / USEFUL (deep orange) with a 50% soft text shadow, on the light
 'paper' background, inside a dashed "selection box" whose lines run past the corners on every side
-(design-tool guide lines), with small square corner handles. ~1.2 s on screen.
+(design-tool guide lines), with small square corner handles. Box opens over 0.8 s; ~1.6 s on screen.
 DO NOT EDIT per reel: every reel must use this file unchanged.
 
 Use as a scene in a Reel:  (series_scene(t0), t0, t0 + SERIES_DUR)
@@ -11,7 +11,8 @@ where t0 = start time of the word "Welcome" in "Welcome to Boring But Useful."
 """
 from light import *
 
-SERIES_DUR = 1.2
+SERIES_DUR = 1.6                      # editor: give the box time to open (box 0.8 s)
+BOX_DUR = 0.8
 _LINES = [("BORING BUT", 885, INK), ("USEFUL", 1015, ACCENT)]   # never more than 2 lines
 _SIZE = 116
 _FONT = "InterDisplay-Black.otf"
@@ -25,10 +26,10 @@ def series_card(L, t, t0):
     a = 1 - prog(t, t0 + SERIES_DUR - 0.18, t0 + SERIES_DUR)
     if a <= 0 or t < t0:
         return
-    r = grow_box(L, _BOX, prog(t, t0, t0 + 0.45), a, _EXT)
+    r = grow_box(L, _BOX, prog(t, t0, t0 + BOX_DUR), a, _EXT)
     tmp = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     for i, (word, y, col) in enumerate(_LINES):
-        p = eo(prog(t, t0 + 0.05 + 0.06 * i, t0 + 0.4 + 0.06 * i))
+        p = eo(prog(t, t0 + 0.1 + 0.1 * i, t0 + 0.75 + 0.1 * i))
         stext(tmp, word, 540, y, _SIZE, col, _FONT, alpha=a * max(p, 0.001), blur=(1 - p) * 8)
     clip_to(L, tmp, r)
 

@@ -82,31 +82,87 @@ def guide_box(L, box, frac, alpha, handles=1.0, ext=90):
                         outline=col, width=4)
 
 
+def grow_box(L, box, p, alpha, ext=90):
+    """Animated guide box: one vertex appears at the box centre, splits into 4 vertices that travel out to the
+    4 corners (p 0..1), dragging the dashed edges with them; the guide lines then run past the corners.
+    Returns the current rectangle (use it to reveal content with `clip_to`)."""
+    if alpha <= 0 or p <= 0:
+        return None
+    x0, y0, x1, y1 = box
+    cx, cy = (x0 + x1) / 2, (y0 + y1) / 2
+    g = eback(clamp(p / 0.8), 1.15)                    # corners travel out with a tiny overshoot
+    r = (lerp(cx, x0, g), lerp(cy, y0, g), lerp(cx, x1, g), lerp(cy, y1, g))
+    e = ext * eo(prog(p, 0.6, 1.0))                     # guides extend after the box has opened
+    d = ImageDraw.Draw(L)
+    col = GUIDE_COL + (int(255 * alpha),)
+    rx0, ry0, rx1, ry1 = r
+    if rx1 - rx0 > 2:
+        _dashed(d, (rx0 - e, ry0), (rx1 + e, ry0), 1, col)
+        _dashed(d, (rx1 + e, ry1), (rx0 - e, ry1), 1, col)
+    if ry1 - ry0 > 2:
+        _dashed(d, (rx1, ry0 - e), (rx1, ry1 + e), 1, col)
+        _dashed(d, (rx0, ry1 + e), (rx0, ry0 - e), 1, col)
+    h = _HANDLE * eback(clamp(p / 0.25), 1.6)            # the vertex pops in first, then splits
+    for vx, vy in ((rx0, ry0), (rx1, ry0), (rx1, ry1), (rx0, ry1)):
+        d.rectangle((vx - h / 2, vy - h / 2, vx + h / 2, vy + h / 2), fill=(255, 255, 255, int(255 * alpha)),
+                    outline=col, width=4)
+    return r
+
+
+def clip_to(L, tmp, rect, grow=0):
+    """Composite layer `tmp` onto L, keeping only what is inside `rect` (expanded by `grow` px)."""
+    if rect is None:
+        return
+    m = Image.new("L", (W, H), 0)
+    x0, y0, x1, y1 = rect
+    ImageDraw.Draw(m).rectangle((x0 - grow, y0 - grow, x1 + grow, y1 + grow), fill=255)
+    tmp.putalpha(ImageChops.multiply(tmp.getchannel("A"), m))
+    L.alpha_composite(tmp)
+
+
+def _ease_count(x):
+    return 1 - (1 - x) ** 4        # fast start, the last few values slide in one by one
+
+
 def hero_number(L, t, val, t0, t1, label=None, cy=860, size=300, fmt="{:,}", label_t=None, out=None,
-                col=ACCENT, label_size=78, pad=(70, 30)):
-    """Big number centred on screen inside a dashed guide box, counting from 0 to `val` between t0 and t1,
-    with an optional one-line label underneath (never more than 2 lines in total).
-    The box is sized to the FINAL number so it doesn't jitter while counting."""
+                col=ACCENT, label_size=78, pad=(70, 30), box_t=None):
+    """Big number centred on screen inside the animated dashed guide box.
+    - Box: one vertex at the centre splits into 4 corners (from box_t, default t0-0.3, 0.45 s); the number is
+      revealed inside the box as it grows.
+    - Count 0 -> val between t0 and t1, slot style: each new value slides up from the bottom of the box, blurred,
+      and sharpens as it reaches the centre; the old value slides out through the top, blurring.
+    - Optional one-line label underneath (2 lines max in total).
+    The box is sized to the FINAL number so it never jitters."""
     k = 1 - eio(prog(t, *out)) if out else 1
     if k <= 0:
         return
-    a = eo(prog(t, t0 - 0.2, t0)) * k          # fully visible from t0 (frame 0 must read)
-    if a <= 0:
-        return
+    bt = t0 - 0.3 if box_t is None else box_t
     final = fmt.format(val)
     fw = text_w(final, "InterDisplay-Black.otf", size)
-    # visual box around the digits (cap height ≈ 0.73 em for Inter Display Black)
-    ch = size * 0.73
+    ch = size * 0.73                                   # cap height of Inter Display Black
     box = (540 - fw / 2 - pad[0], cy - ch / 2 - pad[1] - 8, 540 + fw / 2 + pad[0], cy + ch / 2 + pad[1] - 8)
-    guide_box(L, box, eio(prog(t, t0, t0 + 0.5)), a, eback(prog(t, t0 + 0.4, t0 + 0.65), 1.4))
-    v = int(round(val * eio(prog(t, t0, t1))))
-    land = eback(prog(t, t1 - 0.05, t1 + 0.25), 2.0) if t >= t1 - 0.05 else 0
-    sc = 1 + 0.06 * (1 - land) * (t >= t1 - 0.05)
-    stext(L, fmt.format(v), 540, cy - size * 0.115, size, col, "InterDisplay-Black.otf", alpha=a, scale=sc)
+    r = grow_box(L, box, prog(t, bt, bt + 0.45), k)
+    if r is None:
+        return
+    # slot-style count
+    v = val * _ease_count(prog(t, t0, t1))
+    c = int(v); f = v - c
+    if c >= val:
+        c, f = val, 0.0
+    S = (box[3] - box[1]) * 0.95                        # slide distance = box height
+    ty = cy - size * 0.115
+    tmp = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    for value, dy in ((c, -f * S), (c + 1, (1 - f) * S)):
+        if value > val or abs(dy) >= S:
+            continue
+        q = abs(dy) / S                                 # 0 at the centre, 1 at the box edge
+        stext(tmp, fmt.format(value), 540, ty + dy, size, col, "InterDisplay-Black.otf",
+              alpha=(1 - q) ** 1.3, blur=q * 16)
+    clip_to(L, tmp, (box[0] + 6, box[1] + 6, box[2] - 6, box[3] - 6) if r == box else
+            (max(r[0], box[0] + 6), max(r[1], box[1] + 6), min(r[2], box[2] - 6), min(r[3], box[3] - 6)))
     if label:
         lt = label_t if label_t is not None else t1
         p = eo(prog(t, lt, lt + 0.35))
         if p > 0:
             stext(L, label, 540, box[3] + 90 + label_size * 0.75,   # below the guide-line ends
-                  label_size, INK, "InterDisplay-Bold.otf",
-                  alpha=p * k, blur=(1 - p) * 8)
+                  label_size, INK, "InterDisplay-Bold.otf", alpha=p * k, blur=(1 - p) * 8)

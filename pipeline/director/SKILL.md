@@ -342,4 +342,10 @@ Format: `- [YYYY-MM-DD, <reel>] <rule>`
   hook = "120" / "passwords per person"). Shrink the size or shorten the words instead.
 - [2026-12-11, brand-passwords] Hero numbers: centred on screen, inside the same dashed guide box as the series ident,
   with a one-line label underneath (`light.hero_number()`). Counts from 0, box sized to the final number.
+- [2026-12-11, brand-passwords] Number count = slot slide: each new value rises from the bottom of the box blurred and
+  sharpens at the centre; the old value leaves through the top, blurring. Count eases out (quart) so the last values
+  slide in one by one. Never a plain in-place number swap.
+- [2026-12-11, brand-passwords] Box animation = one vertex at the centre splits into 4 vertices that travel to the 4 corners,
+  dragging the dashed edges; guide lines extend past the corners after it opens (`light.grow_box()`). Text inside is
+  revealed by the growing box (`light.clip_to()`), never popped in separately. Never draw the box from different start points.
 - [2026-12-11, brand-signup] Any "fake" UI used as a villain (popups, forms) is plain and unbranded, never a look-alike of a real company.

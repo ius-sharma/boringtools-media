@@ -20,15 +20,17 @@ _EXT = 90                             # how far each line runs past the corners 
 
 
 def series_card(L, t, t0):
-    """Draw the series ident onto layer L at time t (ident starts at t0)."""
-    a = min(eo(prog(t, t0, t0 + 0.12)), 1 - prog(t, t0 + SERIES_DUR - 0.18, t0 + SERIES_DUR))
-    if a <= 0:
+    """Draw the series ident onto layer L at time t (ident starts at t0).
+    One vertex at the centre splits into the 4 corners; the words are revealed inside the box as it grows."""
+    a = 1 - prog(t, t0 + SERIES_DUR - 0.18, t0 + SERIES_DUR)
+    if a <= 0 or t < t0:
         return
-    guide_box(L, _BOX, eio(prog(t, t0, t0 + 0.45)), a, eback(prog(t, t0 + 0.38, t0 + 0.62), 1.4), _EXT)
+    r = grow_box(L, _BOX, prog(t, t0, t0 + 0.45), a, _EXT)
+    tmp = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     for i, (word, y, col) in enumerate(_LINES):
-        p = eo(prog(t, t0 + 0.06 + 0.07 * i, t0 + 0.36 + 0.07 * i))
-        if p > 0:
-            stext(L, word, 540, y, _SIZE, col, _FONT, alpha=a * p, blur=(1 - p) * 10, scale=lerp(0.9, 1, p))
+        p = eo(prog(t, t0 + 0.05 + 0.06 * i, t0 + 0.4 + 0.06 * i))
+        stext(tmp, word, 540, y, _SIZE, col, _FONT, alpha=a * max(p, 0.001), blur=(1 - p) * 8)
+    clip_to(L, tmp, r)
 
 
 def series_scene(t0):

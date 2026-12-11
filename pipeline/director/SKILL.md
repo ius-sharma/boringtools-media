@@ -222,7 +222,7 @@ Soft shadows, not hard ones.
 | Move / zoom / camera | ease-in-out | 0.4-0.8 s |
 | Pop / emphasis | back-out, overshoot ≤ 10% | 0.3-0.4 s |
 | Scene transition | blur + scale + fade, or a match move | 0.3-0.5 s |
-| **Box / frame reveal** (guide box opening) | ease-out with ~15% overshoot | **0.8-1.0 s, never under 0.7 s** |
+| **Box / frame reveal** (guide box opening) | ease-out with ~15% overshoot | **~1.2-1.4 s, never under 1.0 s** |
 | **Number count** (slot slide) | ease-out quart | 1.5-2 s |
 
 - **One hero motion at a time.** Max 2-3 things moving at once, and only one of them important.
@@ -323,7 +323,7 @@ The render kit lives in the boringtools-media repo under `pipeline/` (read `pipe
   | Any framed element | `grow_box()` + `clip_to()` (content revealed by the growing box) |
   | Series ident | `series_card.series_scene(t_welcome)` |
 - Growth rules from the routine (mirror angle, hook families, two-exit close) sit on top of this skill; where they conflict, they win.
-  Exception set by the editor: the series ident runs ~1.6 s (G4 said ~1.2 s) so the box can open properly.
+  Exception set by the editor: the series ident runs ~2 s (G4 said ~1.2 s) so the box can open properly.
 
 ---
 
@@ -362,7 +362,8 @@ Format: `- [YYYY-MM-DD, <reel>] <rule>`
 - [2026-12-11, brand-passwords] Box animation = one vertex at the centre splits into 4 vertices that travel to the 4 corners,
   dragging the dashed edges; guide lines extend past the corners after it opens (`light.grow_box()`). Text inside is
   revealed by the growing box (`light.clip_to()`), never popped in separately. Never draw the box from different start points.
-- [2026-12-11, brand-passwords] Give the box time to open: 0.8-1.0 s (hero number 0.9 s, series ident 0.8 s, ident on screen
-  ~1.6 s). A 0.45 s opening was rejected as too fast ("animation accha hi nahi lagega"). Start it ~0.3 s before frame 0
-  when it opens a reel, so frame 0 already shows the number.
+- [2026-12-11, brand-passwords] Give the box time to open: ~1.2-1.4 s, never under 1.0 s. A 0.45 s opening was rejected as
+  too fast ("animation accha hi nahi lagega"), and 0.8-0.9 s was still "thoda aur time do". The kit defaults (0.9 s / 0.8 s)
+  are older: pass the longer duration when building the reel (`hero_number(box_dur=1.3)`, series ident box ~1.2 s, so the
+  ident sits ~2 s on screen). Start it ~0.4 s before frame 0 when it opens a reel, so frame 0 already shows the number.
 - [2026-12-11, brand-signup] Any "fake" UI used as a villain (popups, forms) is plain and unbranded, never a look-alike of a real company.

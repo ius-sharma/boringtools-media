@@ -98,6 +98,22 @@ Why it wins:
 So, by default: build frame 0 around a **recognisable everyday object of the pain** (generic, unbranded, never a copy of a
 real company's UI), with ≤5 words of text supporting it. Use word-only hooks only when the idea has no visual villain.
 
+### What the top-performing SaaS shorts do (research, Dec 2026)
+- **Lovable** (24M / 13M / 6.3M views): open on a surprising *world* fact with a number ("How much coffee do humans
+  drink?": 2B+ cups a day), not on the product. The first ~15 s feel like entertainment; the product arrives as the answer.
+- **Headspace** (4.8M): myth on screen for 2 s, then why it's wrong.
+- **Canva** (2-8M per video): one technique per video, short screen demo.
+- **3,623 SaaS YouTube videos (Grizzle):** Shorts titles with a money amount 3.7x median, "What…" 3.2x, "I/my" 2.8x,
+  "Mistake" 2.3x. Shorts under 15 s 2.7x; 45-60 s only 0.5x → long shorts need re-hooks.
+- **500 viral shorts (Fluxnote):** most common openers are a specific-number claim (14%), POV (11%), contradiction (10%, most comments).
+- **Viral SaaS slideshows (Slidemill):** the hook is about the viewer's problem, not the software; name a number; product later.
+
+Common DNA, apply every time: **(1)** hook is about the world or the viewer, not the product; **(2)** specific: a real
+number, money, a named thing; **(3)** a curiosity gap or contradiction; **(4)** the product arrives as the answer.
+Strongest combo so far (editor-approved): **real surprising stat + number counter + visual villain**, e.g. "The average
+person has 120 passwords" (NordPass, 2026) over a growing wall of "Sign up" popups. Any stat must be real, sourced, and
+credited on screen in small text. End with a callback to the hook ("Send this to someone with 120 passwords").
+
 ### How to present hooks
 Give **at least 5 options** from different families, **including at least one visual pattern-break**. For each: frame 0
 (what is on screen), voice line, family, and why it works. Then pick one and say why in 2-3 lines, plus a runner-up to test later.
@@ -107,7 +123,14 @@ A hook is weak if it only describes; it must surprise, make them laugh, or trigg
 
 ## 5. Script (write for the ear)
 
-- Pace: **2.6-3 words per second**. 20 s of voice ≈ 55-60 words ≈ 280-320 characters.
+- Pace: **2.8-3 words per second**. **The voice runs wall to wall: no pauses, no silent tail.** Fill the whole length.
+  | Reel length | Words | Characters (approx.) |
+  |---|---|---|
+  | 20 s | 55-60 | 300-340 |
+  | 30 s | 85-90 | 500-540 |
+  | 40 s | 115-120 | 680-720 |
+  The end card appears *under* the last spoken lines (hold ≤1 s after the last word), not after them in silence.
+- Long reels (30 s+) need a **re-hook every ~8 s**: a new question, a twist ("Boom, password one twenty-one"), a new visual.
 - Short sentences. One idea per sentence. Contractions. Talk like a friend, not an ad.
 - Numbers as people say them ("eleven point six", not "11.60").
 - Structure (default, 15-25 s):
@@ -303,4 +326,8 @@ Format: `- [YYYY-MM-DD, <reel>] <rule>`
 - [2026-12-11, brand-signup] Always offer ≥5 hooks across families, at least one visual pattern-break, each with
   frame 0 + voice + why. A first round of 3 descriptive hooks was rejected as "not good".
 - [2026-12-11, brand-signup] Briefs, pain lines and takeaways are written in English (voice and on-screen language is English).
+- [2026-12-11, brand-passwords] No pauses in the video. The script fills the full length at ~2.9 words/s
+  (40 s ≈ 115-120 words). A 97-word script for 40 s was rejected as "too small".
+- [2026-12-11, brand-passwords] Hooks come from research on top-performing shorts (section 4), not just intuition.
+  Approved: real stat + number counter + visual villain.
 - [2026-12-11, brand-signup] Any "fake" UI used as a villain (popups, forms) is plain and unbranded, never a look-alike of a real company.

@@ -322,6 +322,10 @@ The render kit lives in the boringtools-media repo under `pipeline/` (read `pipe
   | Hero number | `hero_number()` (centre vertex → 4-corner box 0.9 s, slot-slide count from 0, label below) |
   | Any framed element | `grow_box()` + `clip_to()` (content revealed by the growing box) |
   | Series ident | `series_card.series_scene(t_welcome)` |
+  | Emphasised word | `stext(..., fname=SERIF_I)` on its own line |
+  | Main button + click | `gbutton()` + `cursor()` |
+  | Point at a real line | `marker()` (highlighter swipe) |
+  | "Not this" | `strike()` |
 - Growth rules from the routine (mirror angle, hook families, two-exit close) sit on top of this skill; where they conflict, they win.
   Exception set by the editor: the series ident runs ~2 s (G4 said ~1.2 s) so the box can open properly.
 
@@ -366,4 +370,16 @@ Format: `- [YYYY-MM-DD, <reel>] <rule>`
   too fast ("animation accha hi nahi lagega"), and 0.8-0.9 s was still "thoda aur time do". The kit defaults (0.9 s / 0.8 s)
   are older: pass the longer duration when building the reel (`hero_number(box_dur=1.3)`, series ident box ~1.2 s, so the
   ident sits ~2 s on screen). Start it ~0.4 s before frame 0 when it opens a reel, so frame 0 already shows the number.
+- [2026-12-11, brand-passwords, frames v1] The emphasised word goes on its OWN line in a CONTRAST font
+  (`SERIF_I` = Instrument Serif Italic, accent colour, much bigger), e.g. "How many sites did you use" / "once?".
+  Don't just make one word of the same font bolder inside the sentence.
+- [2026-12-11, brand-passwords, frames v1] The dashed guide box is a signature, not a highlighter. Use it ONLY for the hook's
+  hero number and the series ident (and at most one other key moment). Not on screenshots, not on "0 uploads", not on the
+  end card. Other ways to point at things: spotlight + lift the element out of the screenshot (magnified, shadowed) with a
+  cursor click; highlighter swipe (`light.marker()`) on a real line of text; unframed slot number (`hero_number(framed=False)`).
+- [2026-12-11, brand-passwords, frames v1] We make a video, not a website. Buttons are motion-graphic buttons: ONE main
+  button only (no secondary/outline buttons), orange gradient with a glossy top and coloured soft shadow, soft radius
+  (not a pill, no border) (`light.gbutton()`), and a small cursor travels to it and clicks (`light.cursor()`).
+- [2026-12-11, brand-passwords, frames v1] No crude crosses drawn over things. To say "no X": a clean typographic
+  strike-through on the word (`light.strike()`) and the object falling away blurred, then the answer in big type.
 - [2026-12-11, brand-signup] Any "fake" UI used as a villain (popups, forms) is plain and unbranded, never a look-alike of a real company.

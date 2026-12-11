@@ -125,7 +125,7 @@ def _ease_count(x):
 
 
 def hero_number(L, t, val, t0, t1, label=None, cy=860, size=300, fmt="{:,}", label_t=None, out=None,
-                col=ACCENT, label_size=78, pad=(70, 30), box_t=None, box_dur=0.9):
+                col=ACCENT, label_size=78, pad=(70, 30), box_t=None, box_dur=0.9, framed=True):
     """Big number centred on screen inside the animated dashed guide box.
     - Box: one vertex at the centre splits into 4 corners (from box_t, default t0-0.3, box_dur 0.9 s: give it time, never < 0.7 s); the number is
       revealed inside the box as it grows.
@@ -141,9 +141,14 @@ def hero_number(L, t, val, t0, t1, label=None, cy=860, size=300, fmt="{:,}", lab
     fw = text_w(final, "InterDisplay-Black.otf", size)
     ch = size * 0.73                                   # cap height of Inter Display Black
     box = (540 - fw / 2 - pad[0], cy - ch / 2 - pad[1] - 8, 540 + fw / 2 + pad[0], cy + ch / 2 + pad[1] - 8)
-    r = grow_box(L, box, prog(t, bt, bt + box_dur), k)
-    if r is None:
-        return
+    if framed:
+        r = grow_box(L, box, prog(t, bt, bt + box_dur), k)
+        if r is None:
+            return
+    else:
+        r = box                                         # unframed: same slot count, no guide box
+        if t < bt:
+            return
     # slot-style count
     v = val * _ease_count(prog(t, t0, t1))
     c = int(v); f = v - c
@@ -164,5 +169,79 @@ def hero_number(L, t, val, t0, t1, label=None, cy=860, size=300, fmt="{:,}", lab
         lt = label_t if label_t is not None else t1
         p = eo(prog(t, lt, lt + 0.35))
         if p > 0:
-            stext(L, label, 540, box[3] + 90 + label_size * 0.75,   # below the guide-line ends
+            ly = box[3] + (90 if framed else 10) + label_size * 0.75   # below the guide-line ends
+            stext(L, label, 540, ly,
                   label_size, INK, "InterDisplay-Bold.otf", alpha=p * k, blur=(1 - p) * 8)
+
+
+# ---------- emphasis without the box ----------
+SERIF_I = "InstrumentSerif-Italic.ttf"   # contrast font for the ONE emphasised word (accent colour, own line)
+
+
+def marker(L, rect, frac=1.0, alpha=1.0, col=(255, 170, 110), opacity=0.55):
+    """Highlighter-pen swipe behind text, drawn left -> right (frac 0..1)."""
+    if frac <= 0 or alpha <= 0:
+        return
+    x0, y0, x1, y1 = rect
+    xe = x0 + (x1 - x0) * frac
+    m = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    ImageDraw.Draw(m).rounded_rectangle((x0, y0, xe, y1), 10, fill=col + (int(255 * opacity * alpha),))
+    L.alpha_composite(m)
+
+
+def strike(L, x0, x1, y, frac=1.0, alpha=1.0, width=14, col=ACCENT):
+    """Clean typographic strike-through drawn left -> right."""
+    if frac <= 0:
+        return
+    d = ImageDraw.Draw(L)
+    d.rounded_rectangle((x0, y - width / 2, x0 + (x1 - x0) * frac, y + width / 2), width // 2,
+                        fill=col[:3] + (int(255 * alpha),))
+
+
+def gbutton(L, cx, cy, text, size=54, alpha=1.0, press=0.0, w=None):
+    """Main call-to-action button for video: orange gradient, soft radius (not a pill), no border, glossy top,
+    soft coloured shadow. press 0..1 squashes it slightly (click)."""
+    if alpha <= 0:
+        return
+    tw = text_w(text, "InterDisplay-Bold.otf", size)
+    bw = int(w or tw + 150); bh = int(size * 2.3); r = int(bh * 0.28)
+    B = Image.new("RGBA", (bw + 200, bh + 200), (0, 0, 0, 0))
+    sh = Image.new("RGBA", B.size, (0, 0, 0, 0))
+    ImageDraw.Draw(sh).rounded_rectangle((110, 125, 90 + bw, 115 + bh), r, fill=(234, 88, 12, 110))
+    B.alpha_composite(sh.filter(ImageFilter.GaussianBlur(22)))
+    g = vgrad(bw, bh, (255, 154, 72, 255), (226, 72, 8, 255))
+    g.putalpha(rr_mask(bw, bh, r))
+    B.alpha_composite(g, (100, 100))
+    gl = Image.new("RGBA", (bw, bh), (0, 0, 0, 0))
+    ImageDraw.Draw(gl).rounded_rectangle((3, 3, bw - 3, bh // 2), r, fill=(255, 255, 255, 46))
+    B.alpha_composite(gl, (100, 100))
+    d = ImageDraw.Draw(B)
+    d.text((100 + bw / 2, 100 + bh / 2 + 4), text, font=font("InterDisplay-Bold.otf", size), fill=(0, 0, 0, 40), anchor="mm")
+    d.text((100 + bw / 2, 100 + bh / 2), text, font=font("InterDisplay-Bold.otf", size), fill=(255, 255, 255, 255), anchor="mm")
+    place(L, B, cx, cy, alpha=alpha, scale=1 - 0.05 * press)
+
+
+@functools.lru_cache(4)
+def _cursor_img(s):
+    c = Image.new("RGBA", (int(80 * s) + 40, int(110 * s) + 40), (0, 0, 0, 0))
+    pts = [(0, 0), (0, 78), (20, 60), (34, 92), (48, 86), (34, 55), (60, 55)]
+    pts = [(20 + x * s, 20 + y * s) for x, y in pts]
+    shd = Image.new("RGBA", c.size, (0, 0, 0, 0))
+    ImageDraw.Draw(shd).polygon([(x + 3, y + 5) for x, y in pts], fill=(0, 0, 0, 90))
+    c.alpha_composite(shd.filter(ImageFilter.GaussianBlur(4)))
+    d = ImageDraw.Draw(c)
+    d.polygon(pts, fill=(255, 255, 255, 255))
+    d.line(pts + [pts[0]], fill=(15, 23, 42, 255), width=max(3, int(4 * s)), joint="curve")
+    return c
+
+
+def cursor(L, x, y, s=1.3, alpha=1.0, click=0.0):
+    """Small arrow cursor with its tip at (x, y). click 0..1 shows a ripple ring at the tip."""
+    if alpha <= 0:
+        return
+    if click > 0:
+        d = ImageDraw.Draw(L)
+        r = 20 + 50 * click
+        d.ellipse((x - r, y - r, x + r, y + r), outline=(234, 88, 12, int(200 * (1 - click))), width=5)
+    im = _cursor_img(s)
+    L.alpha_composite(im if alpha >= 1 else scene_xform(im, alpha=alpha), (int(x - 20), int(y - 20)))

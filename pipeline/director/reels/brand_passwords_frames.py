@@ -132,15 +132,11 @@ def s01():  # 0-4 s hook
     return save(L, "01_hook_120", [B])
 
 
-def s02():  # 4-7 s re-hook
+def s02():  # 4-7 s re-hook: emphasised word in a contrast font, on its own line
     L = new()
-    stext(L, "How many are for a site", 540, 820, 70, INK, "InterDisplay-Bold.otf")
-    w1 = text_w("you used ", "InterDisplay-Bold.otf", 70); w2 = text_w("ONCE?", "InterDisplay-Black.otf", 130)
-    x0 = 540 - (w1 + w2) / 2
-    stext(L, "you used", x0, 965, 70, INK, "InterDisplay-Bold.otf", anchor="l")
-    stext(L, "ONCE?", x0 + w1, 945, 130, ACCENT, "InterDisplay-Black.otf", anchor="l")
+    stext(L, "How many sites did you use", 540, 800, 66, INK, "InterDisplay-Bold.otf")
+    stext(L, "once?", 540, 975, 260, ACCENT, SERIF_I, sh_opacity=0.35)
     return save(L, "02_used_once")
-
 
 def s03():  # 7-9 s series ident
     from series_card import series_scene
@@ -184,27 +180,32 @@ def s07():  # 15-17 s turn: popups shatter
     return save(L, "07_skip_all_that")
 
 
-def s08():  # 17-20 s open BoringTools, PDF Merger (header with Sign in/Register cropped out)
+def s08():  # 17-20 s open BoringTools, pick PDF Merger: spotlight + lifted badge + cursor (no box)
     L = new()
     stext(L, "Open BoringTools", 540, 400, 76, INK, "InterDisplay-Bold.otf")
-    w = 900
-    h = shot_card(L, "10-38-29-328Z", (16, 140, 524, 610), w, 540, 1000,
-                  dim=None)
-    # spotlight ring on the badge
-    k = w / 508; top = 1000 - h / 2
-    gb = (100 + 133 * k, top + 4 * k, 90 + 360 * k, top + 38 * k)   # around the 'PDF Merger & Page Manager' badge
-    guide_box(L, gb, 1, 1, 1, ext=40)
+    w = 900; k = w / 508
+    im = Image.open(SHOTS + "10-38-29-328Z.png").convert("RGB")
+    crop = (16, 140, 524, 610)
+    top = 1000 - int((crop[3] - crop[1]) * k) / 2
+    bx0, by0, bx1, by1 = 157, 150, 368, 173           # badge in screenshot px
+    shot_card(L, "10-38-29-328Z", crop, w, 540, 1000, dim=(0, 0, 0, 0))
+    b = im.crop((bx0 - 4, by0 - 3, bx1 + 4, by1 + 3)); b = b.resize((b.width * 4, b.height * 4), Image.LANCZOS)
+    bw = int((bx1 - bx0 + 8) * k * 1.7); bh = int(b.height * bw / b.width)
+    b = b.resize((bw, bh), Image.LANCZOS).convert("RGBA"); b.putalpha(rr_mask(bw, bh, bh // 2))
+    c = Image.new("RGBA", (bw + 160, bh + 160), (0, 0, 0, 0))
+    c.alpha_composite(soft_shadow(bw, bh, bh // 2, opacity=0.28, dy=16)); c.alpha_composite(b, (80, 80))
+    bcx = 90 + ((bx0 + bx1) / 2 - crop[0]) * k; bcy = top + ((by0 + by1) / 2 - crop[1]) * k - 30
+    place(L, c, bcx, bcy)
+    cursor(L, bcx + bw * 0.47, bcy + bh * 0.25, click=0.45)
     return save(L, "08_open_pdf_merger")
 
-
-def s09():  # 20-25 s actions
+def s09():  # 20-25 s actions: one main gradient button + cursor
     L = new()
-    stext(L, "Reorder. Rotate.", 540, 520, 84, INK, "InterDisplay-Black.otf")
-    stext(L, "Delete. Export.", 540, 630, 84, ACCENT, "InterDisplay-Black.otf")
-    shot_card(L, "10-38-29-328Z", (36, 330, 504, 610), 820, 540, 1080)
-    pill(L, 330, 1440, "Reorder"); pill(L, 750, 1440, "Rotate", filled=False)
+    stext(L, "Reorder. Rotate.", 540, 640, 90, INK, "InterDisplay-Black.otf")
+    stext(L, "Delete. Export.", 540, 760, 90, ACCENT, "InterDisplay-Black.otf")
+    gbutton(L, 540, 1060, "Export PDF", 62, press=0.6)
+    cursor(L, 738, 1085, click=0.5)
     return save(L, "09_actions")
-
 
 def s10():  # 24.6 s Done
     L = new()
@@ -215,21 +216,19 @@ def s10():  # 24.6 s Done
     return save(L, "10_done")
 
 
-def s11():  # 26-28 s never leaves your browser (real line from the tool)
+def s11():  # 26-28 s never leaves your browser: highlighter swipe on the tool's real line (no box)
     L = new()
-    stext(L, "Never leaves", 540, 470, 100, INK, "InterDisplay-Black.otf")
-    stext(L, "your browser.", 540, 590, 100, ACCENT, "InterDisplay-Black.otf")
-    shot_card(L, "10-38-29-328Z", (186, 279, 420, 305), 820, 540, 960, r=20)
-    guide_box(L, (238, 924, 934, 1000), 1, 1, 1, ext=30)
+    stext(L, "Never leaves", 540, 600, 100, INK, "InterDisplay-Black.otf")
+    stext(L, "your browser.", 540, 720, 100, ACCENT, "InterDisplay-Black.otf")
+    shot_card(L, "10-38-29-328Z", (186, 279, 420, 305), 820, 540, 1000, r=20)
+    marker(L, (250, 968, 930, 1034), 1.0, opacity=0.35)
     tag(L, "From the PDF Merger page", 1200)
     return save(L, "11_never_leaves_browser")
 
-
-def s12():  # 28-29.6 s 0 uploads
+def s12():  # 28-30 s 0 uploads: slot number, no box
     L = new()
-    hero_number(L, 3.0, 0, 0.15, 0.2, label="files uploaded", label_t=0.3)
+    hero_number(L, 3.0, 0, 0.15, 0.2, label="files uploaded", label_t=0.3, framed=False, size=420, cy=820)
     return save(L, "12_zero_uploads")
-
 
 def s13():  # 29.6-32.6 s same for other tools (real results)
     L = new()
@@ -244,29 +243,26 @@ def s13():  # 29.6-32.6 s same for other tools (real results)
     return save(L, "13_same_for_these")
 
 
-def s14():  # 32.6-33.6 s No account
+def s14():  # 33-34 s No account: typographic strike-through, signup popup falling away
     L = new()
-    popup(L, 540, 900, "signup", alpha=0.55, rot=-3)
-    d = ImageDraw.Draw(L)
-    d.line((300, 680, 780, 1120), fill=ACCENT, width=34)
-    d.line((780, 680, 300, 1120), fill=ACCENT, width=34)
-    stext(L, "No account.", 540, 1330, 110, INK, "InterDisplay-Black.otf")
+    popup(L, 820, 1420, "signup", alpha=0.35, blur=10, scale=0.6, rot=-24)
+    sw = text_w("Sign up", "InterDisplay-Bold.otf", 120)
+    stext(L, "Sign up", 540, 790, 120, (148, 163, 184, 255), "InterDisplay-Bold.otf", sh_opacity=0.2)
+    strike(L, 540 - sw / 2 - 20, 540 + sw / 2 + 20, 808, 1.0)
+    stext(L, "No account.", 540, 960, 130, INK, "InterDisplay-Black.otf")
     return save(L, "14_no_account")
 
-
-def s15():  # 35-40 s end card
+def s15():  # 35-40 s end card: wordmark + main gradient button + cursor (no box)
     L = new()
-    box = (200, 700, 880, 900)
-    guide_box(L, box, 1, 1, 1)
-    w1 = text_w("Boring", "InterDisplay-Black.otf", 110)
-    w2 = text_w("Tools", "InterDisplay-Black.otf", 110)
+    w1 = text_w("Boring", "InterDisplay-Black.otf", 130); w2 = text_w("Tools", "InterDisplay-Black.otf", 130)
     x0 = 540 - (w1 + w2) / 2
-    stext(L, "Boring", x0, 790, 110, INK, "InterDisplay-Black.otf", anchor="l")
-    stext(L, "Tools", x0 + w1, 790, 110, ACCENT, "InterDisplay-Black.otf", anchor="l")
-    stext(L, "free · no signup", 540, 1040, 64, INK, "InterDisplay-Bold.otf")
-    stext(L, "boringtoolsai.com", 540, 1130, 56, ACCENT, "Inter-SemiBold.otf")
-    stext(L, "Send this to someone", 540, 1330, 52, INK2, "Inter-SemiBold.otf", sh_opacity=0.3)
-    stext(L, "with 120 passwords.", 540, 1400, 52, INK2, "Inter-SemiBold.otf", sh_opacity=0.3)
+    stext(L, "Boring", x0, 690, 130, INK, "InterDisplay-Black.otf", anchor="l")
+    stext(L, "Tools", x0 + w1, 690, 130, ACCENT, "InterDisplay-Black.otf", anchor="l")
+    stext(L, "free · no signup", 540, 830, 64, INK2, "InterDisplay-Bold.otf")
+    gbutton(L, 540, 1030, "boringtoolsai.com", 56)
+    cursor(L, 838, 1058)
+    stext(L, "Send this to someone", 540, 1300, 54, INK, "InterDisplay-Bold.otf", sh_opacity=0.35)
+    stext(L, "with 120 passwords.", 540, 1375, 54, INK, "InterDisplay-Bold.otf", sh_opacity=0.35)
     return save(L, "15_end_card")
 
 

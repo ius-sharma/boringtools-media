@@ -197,7 +197,7 @@ Bottom ~350 px is covered by caption/username, right ~140 px by buttons, top ~22
 | Headline line | 70-96 px | Bold |
 | Supporting line | 52-66 px | Medium/SemiBold |
 | Smallest allowed | 40 px | SemiBold |
-- Max 2 font families. Max ~7 words on screen at once (except UI).
+- Max 2 font families. Max ~7 words on screen at once (except UI). **A text block is never more than 2 lines.**
 - Text is built word by word in sync with the voice; key words get the accent colour or weight, not both plus underline plus box.
 - Never let text touch the edge; never two text blocks competing at the same size.
 
@@ -308,8 +308,8 @@ The render kit lives in the boringtools-media repo under `pipeline/` (read `pipe
 - Series ident → `pipeline/kit/series_card.py`, unchanged.
 - Stills: `python3 reel_<name>.py stills <times…>` → review against section 12 before `render`.
 - Brand (house style since 11 Dec 2026, `kit/light.py`): `paper` background (white, subtle gradient to ~10% black at the edges),
-  ink text `(15,23,42)` / secondary `(71,85,105)`, deep-orange accent `(234,88,12)`, every text with a soft 50% drop shadow
-  (`stext()`), Inter / Inter Display. The old navy style is only for the reels made before this.
+  ink text `(15,23,42)` / secondary `(71,85,105)`, deep-orange accent `(234,88,12)`, every text with a tight 50% drop shadow
+  (`stext()`: blur ~3% of text size, not a glow), Inter / Inter Display. The old navy style is only for the reels made before this.
 - Growth rules from the routine (mirror angle, hook families, two-exit close) sit on top of this skill; where they conflict, they win.
 
 ---
@@ -336,5 +336,8 @@ Format: `- [YYYY-MM-DD, <reel>] <rule>`
 - [2026-12-11, brand-passwords] Series ident = text, not a full-screen card: BORING / BUT (ink) / USEFUL (deep orange) inside a
   dashed orange selection box whose lines run past the corners on every side, with square corner handles (`kit/series_card.py`).
 - [2026-12-11, brand-passwords] Colours: white background with a subtle gradient to ~10% black; dark text on top with a
-  soft drop shadow at 50% opacity, so it looks professional. No dark navy backgrounds for new reels.
+  drop shadow at 50% opacity, so it looks professional. No dark navy backgrounds for new reels.
+- [2026-12-11, brand-passwords] Shadow blur stays small (~3% of text size): a crisp lift, never a soft glow.
+- [2026-12-11, brand-passwords] Never put text in 3 lines; 2 lines max (e.g. ident = "BORING BUT" / "USEFUL",
+  hook = "The average person has" / "120 passwords."). Shrink the size or shorten the words instead.
 - [2026-12-11, brand-signup] Any "fake" UI used as a villain (popups, forms) is plain and unbranded, never a look-alike of a real company.

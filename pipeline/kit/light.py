@@ -1,7 +1,8 @@
 """Light house style (editor's direction, 11 Dec 2026).
 
 - Background 'paper': white with a subtle gradient that reaches ~10% black at the edges.
-- Text: dark ink on top, with a soft drop shadow at 50% opacity.
+- Text: dark ink on top, with a tight drop shadow at 50% opacity (small blur, ~3% of text size).
+- Text blocks are never more than 2 lines.
 - Accent: deep orange (better contrast on white than the old light orange).
 Import with `from light import *` after `from reels_lib import *` / `from b2lib import *`.
 """
@@ -36,8 +37,8 @@ def stext(L, s, x, y, size=60, color=INK, fname="Inter-SemiBold.otf", alpha=1, a
     """Text with a soft drop shadow (50% opacity by default)."""
     if alpha <= 0:
         return
-    sb = sh_blur if sh_blur is not None else max(4, size * 0.09)
-    dy = sh_dy if sh_dy is not None else max(3, size * 0.05)
+    sb = sh_blur if sh_blur is not None else max(1.5, size * 0.03)   # tight shadow, not a glow
+    dy = sh_dy if sh_dy is not None else max(2, size * 0.035)
     sh = _shadow_img(s, fname, size, round(sb, 1), sh_opacity)
     # shadow image is padded on all sides by 3*blur; anchor-correct for l/r
     off = {"c": 0, "l": -int(sb * 3), "r": int(sb * 3)}[anchor]

@@ -1,7 +1,7 @@
 """Series ident for "Boring But Useful" (growth rule G4).
 
 Identical on every reel so it is recognisable with sound off. Editor's design (11 Dec 2026):
-no full-screen card; BORING / BUT (ink) / USEFUL (deep orange) with a 50% soft text shadow, on the light
+no full-screen card; two lines BORING BUT (ink) / USEFUL (deep orange) with a 50% soft text shadow, on the light
 'paper' background, inside a dashed "selection box" whose lines run past the corners on every side
 (design-tool guide lines), with small square corner handles. ~1.2 s on screen.
 DO NOT EDIT per reel: every reel must use this file unchanged.
@@ -12,10 +12,10 @@ where t0 = start time of the word "Welcome" in "Welcome to Boring But Useful."
 from light import *
 
 SERIES_DUR = 1.2
-_LINES = [("BORING", 830, INK), ("BUT", 960, INK), ("USEFUL", 1090, ACCENT)]
-_SIZE = 130
+_LINES = [("BORING BUT", 885, INK), ("USEFUL", 1015, ACCENT)]   # never more than 2 lines
+_SIZE = 116
 _FONT = "InterDisplay-Black.otf"
-_BOX = (230, 735, 850, 1185)          # x0, y0, x1, y1 of the dashed selection box
+_BOX = (170, 800, 910, 1100)          # x0, y0, x1, y1 of the dashed selection box
 _EXT = 90                             # how far each line runs past the corners
 _DASH, _GAP, _LW, _HANDLE = 20, 13, 4, 24
 _BOX_COL = (234, 88, 12)

@@ -307,7 +307,9 @@ The render kit lives in the boringtools-media repo under `pipeline/` (read `pipe
   UI shots → `shot()` / `shot10()` with tight crops from the screenshot map; colour flip → `light_scene()`; close → `end_card()`.
 - Series ident → `pipeline/kit/series_card.py`, unchanged.
 - Stills: `python3 reel_<name>.py stills <times…>` → review against section 12 before `render`.
-- Brand: navy background family, orange accent `(255,140,66)`, white + grey `(203,213,225)` text, Inter / Inter Display.
+- Brand (house style since 11 Dec 2026, `kit/light.py`): `paper` background (white, subtle gradient to ~10% black at the edges),
+  ink text `(15,23,42)` / secondary `(71,85,105)`, deep-orange accent `(234,88,12)`, every text with a soft 50% drop shadow
+  (`stext()`), Inter / Inter Display. The old navy style is only for the reels made before this.
 - Growth rules from the routine (mirror angle, hook families, two-exit close) sit on top of this skill; where they conflict, they win.
 
 ---
@@ -331,6 +333,8 @@ Format: `- [YYYY-MM-DD, <reel>] <rule>`
 - [2026-12-11, brand-passwords] Hooks come from research on top-performing shorts (section 4), not just intuition.
   Approved: real stat + number counter + visual villain.
 - [2026-12-11, brand-passwords] Number counters always start from 0 and roll up to the real number.
-- [2026-12-11, brand-passwords] Series ident = text, not a full-screen card: BORING / BUT (white) / USEFUL (orange) inside a
-  dashed orange selection box with square corner handles, on the reel's own background (`kit/series_card.py`).
+- [2026-12-11, brand-passwords] Series ident = text, not a full-screen card: BORING / BUT (ink) / USEFUL (deep orange) inside a
+  dashed orange selection box whose lines run past the corners on every side, with square corner handles (`kit/series_card.py`).
+- [2026-12-11, brand-passwords] Colours: white background with a subtle gradient to ~10% black; dark text on top with a
+  soft drop shadow at 50% opacity, so it looks professional. No dark navy backgrounds for new reels.
 - [2026-12-11, brand-signup] Any "fake" UI used as a villain (popups, forms) is plain and unbranded, never a look-alike of a real company.

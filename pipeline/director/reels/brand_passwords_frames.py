@@ -209,7 +209,7 @@ def s09():  # 20-25 s actions: one main gradient button + cursor
 
 def s10():  # 24.6 s Done
     L = new()
-    box = (330, 720, 750, 1000)
+    box = (170, 715, 910, 1005)   # wider than the word: breathing room left/right
     guide_box(L, box, 1, 1, 1)
     stext(L, "Done.", 540, 845, 150, INK, "InterDisplay-Black.otf")
     stext(L, "One clean PDF.", 540, 1180, 70, INK2, "InterDisplay-Bold.otf")
@@ -230,18 +230,49 @@ def s12():  # 28-30 s 0 uploads: slot number, no box
     hero_number(L, 3.0, 0, 0.15, 0.2, label="files uploaded", label_t=0.3, framed=False, size=420, cy=820)
     return save(L, "12_zero_uploads")
 
-def s13():  # 29.6-32.6 s same for other tools (real results)
-    L = new()
-    stext(L, "Same for these.", 540, 330, 80, INK, "InterDisplay-Black.otf")
-    cells = [("10-40-25-434Z", (36, 140, 504, 560), "GST", 290, 700),
-             ("10-40-13-479Z", (40, 220, 500, 560), "Invoices", 790, 700),
-             ("10-38-20-861Z", (16, 380, 524, 580), "Attendance", 290, 1180),
-             ("10-40-33-966Z", (36, 130, 504, 480), "Photos", 790, 1180)]
-    for f, c, lab, x, y in cells:
-        shot_card(L, f, c, 430, x, y - 20, r=22)
-        pill(L, x, y + 205, lab, size=40)
-    return save(L, "13_same_for_these")
+def fit_card(L, file, crop, cx, cy, cw, ch, pad=22, r=26):
+    """Uniform card (cw x ch); the real screenshot crop is fitted inside with equal padding."""
+    card(L, cx, cy, cw, ch, r=r)
+    im = Image.open(SHOTS + file + ".png").convert("RGB").crop(crop)
+    im = im.resize((im.width * 3, im.height * 3), Image.LANCZOS)
+    sc = min((cw - 2 * pad) / im.width, (ch - 2 * pad) / im.height)
+    im = im.resize((int(im.width * sc), int(im.height * sc)), Image.LANCZOS).convert("RGBA")
+    im.putalpha(rr_mask(im.width, im.height, 12))
+    place(L, im, cx, cy)
 
+
+def cover_card(L, file, crop, cx, cy, cw, ch, r=24, pad=20):
+    """Fixed-size card. The real crop is fitted inside (nothing cut) with equal padding, and the card is filled with
+    the screenshot's own background colour so the padding is seamless and every card has identical edges."""
+    src = Image.open(SHOTS + file + ".png").convert("RGB")
+    im = src.crop(crop)
+    a = np.asarray(im).reshape(-1, 3)
+    edge = np.concatenate([np.asarray(im)[0], np.asarray(im)[-1], np.asarray(im)[:, 0], np.asarray(im)[:, -1]])
+    bg = tuple(int(v) for v in np.median(edge, axis=0)) + (255,)
+    im = im.resize((im.width * 3, im.height * 3), Image.LANCZOS)
+    sc = min((cw - 2 * pad) / im.width, (ch - 2 * pad) / im.height)
+    im = im.resize((int(im.width * sc), int(im.height * sc)), Image.LANCZOS)
+    face = Image.new("RGBA", (cw, ch), bg); face.paste(im, ((cw - im.width) // 2, (ch - im.height) // 2))
+    face.putalpha(rr_mask(cw, ch, r))
+    c = Image.new("RGBA", (cw + 160, ch + 160), (0, 0, 0, 0))
+    c.alpha_composite(soft_shadow(cw, ch, r, opacity=0.2)); c.alpha_composite(face, (80, 80))
+    ImageDraw.Draw(c).rounded_rectangle((80, 80, 80 + cw, 80 + ch), r, outline=(226, 232, 240, 255), width=3)
+    place(L, c, cx, cy)
+
+
+def s13():  # 30-33 s same for other tools: equal grid of identical cards, real crops, name below
+    L = new()
+    stext(L, "Same for these.", 540, 470, 86, INK, "InterDisplay-Black.otf")
+    cw, ch, xs = 380, 250, (320, 760)
+    cells = [("10-40-25-434Z", (46, 647, 479, 907), "GST", 0, 0),
+             ("10-40-19-345Z", (176, 396, 480, 582), "Invoices", 1, 0),
+             ("10-38-20-861Z", (16, 372, 524, 720), "Attendance", 0, 1),
+             ("10-40-33-966Z", (40, 255, 486, 468), "Photos", 1, 1)]
+    for f, c, lab, i, j in cells:
+        cy = 760 + j * 420
+        cover_card(L, f, c, xs[i], cy, cw, ch)
+        stext(L, lab, xs[i], cy + ch / 2 + 55, 46, INK, "InterDisplay-Bold.otf")
+    return save(L, "13_same_for_these")
 
 def s14():  # 33-34 s No account: typographic strike-through, signup popup falling away
     L = new()
@@ -252,17 +283,26 @@ def s14():  # 33-34 s No account: typographic strike-through, signup popup falli
     stext(L, "No account.", 540, 960, 130, INK, "InterDisplay-Black.otf")
     return save(L, "14_no_account")
 
-def s15():  # 35-40 s end card: wordmark + main gradient button + cursor (no box)
+def plane(L, cx, cy, s=1.0, col=ACCENT):
+    d = ImageDraw.Draw(L)
+    p = [(cx - 34 * s, cy + 2 * s), (cx + 36 * s, cy - 28 * s), (cx + 8 * s, cy + 32 * s), (cx - 2 * s, cy + 10 * s)]
+    d.polygon(p, fill=col)
+    d.line([(cx - 2 * s, cy + 10 * s), (cx + 36 * s, cy - 28 * s)], fill=(255, 255, 255, 255), width=max(2, int(3 * s)))
+
+
+def s15():  # 35-40 s end card: brand block on top, share line as its own block at the bottom
     L = new()
     w1 = text_w("Boring", "InterDisplay-Black.otf", 130); w2 = text_w("Tools", "InterDisplay-Black.otf", 130)
     x0 = 540 - (w1 + w2) / 2
-    stext(L, "Boring", x0, 690, 130, INK, "InterDisplay-Black.otf", anchor="l")
-    stext(L, "Tools", x0 + w1, 690, 130, ACCENT, "InterDisplay-Black.otf", anchor="l")
-    stext(L, "free · no signup", 540, 830, 64, INK2, "InterDisplay-Bold.otf")
-    gbutton(L, 540, 1030, "boringtoolsai.com", 56)
-    cursor(L, 838, 1058)
-    stext(L, "Send this to someone", 540, 1300, 54, INK, "InterDisplay-Bold.otf", sh_opacity=0.35)
-    stext(L, "with 120 passwords.", 540, 1375, 54, INK, "InterDisplay-Bold.otf", sh_opacity=0.35)
+    stext(L, "Boring", x0, 600, 130, INK, "InterDisplay-Black.otf", anchor="l")
+    stext(L, "Tools", x0 + w1, 600, 130, ACCENT, "InterDisplay-Black.otf", anchor="l")
+    stext(L, "free · no signup", 540, 740, 64, INK2, "InterDisplay-Bold.otf")
+    gbutton(L, 540, 930, "boringtoolsai.com", 56)
+    cursor(L, 838, 958)
+    # share block: separate, with its own icon and type
+    plane(L, 540, 1250, 1.3)
+    stext(L, "Send this to someone", 540, 1355, 58, INK, "InterDisplay-Bold.otf", sh_opacity=0.35)
+    stext(L, "with 120 passwords.", 540, 1440, 76, ACCENT, SERIF_I, sh_opacity=0.3)
     return save(L, "15_end_card")
 
 

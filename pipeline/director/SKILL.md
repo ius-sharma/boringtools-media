@@ -84,8 +84,24 @@ Hook families (rotate and test; tag every reel with its family):
 | Question | Specific, answerable, personal | "How many classes can you still miss?" |
 | Contrast pair | Before vs after, them vs you | "They spent 2 hours. You spent 40 seconds." |
 | Rare breed | "A rare breed: [virtue] and [lovable flaw]" | "A rare breed: always on time, never on budget." |
+| **Visual pattern-break** (editor's favourite) | Frame 0 *is* the familiar enemy: an object everyone has seen and is annoyed by | A plain "Sign up to continue" popup bouncing in, voice: "You've seen this popup a thousand times." |
 
-Write 3 hooks per reel, read each aloud, pick the one a friend would forward. Say why in one line.
+### Show the enemy, don't describe the situation
+The editor rejected hooks that *describe* the viewer's situation in a sentence ("You just needed ONE PDF merged.")
+and picked the one that *shows* a thing the viewer instantly recognises and already has a feeling about.
+Why it wins:
+- **Recognised before it's read.** A popup, an error, a red "Payment failed", a low-battery warning, an OTP screen, a
+  "File too large" message: the eye understands it in ~0.3 s, before any text is read. Sound-off proof.
+- **Shared annoyance = instant "this is me".** Everyone has fought it, so the mirror happens without saying "you".
+- **It's the villain.** Showing the villain first sets up the product as the hero that kills it (the ✕, the popup shattering).
+- **The voice adds a wink, not information** ("a thousand times"): relatable exaggeration, not a claim.
+So, by default: build frame 0 around a **recognisable everyday object of the pain** (generic, unbranded, never a copy of a
+real company's UI), with ≤5 words of text supporting it. Use word-only hooks only when the idea has no visual villain.
+
+### How to present hooks
+Give **at least 5 options** from different families, **including at least one visual pattern-break**. For each: frame 0
+(what is on screen), voice line, family, and why it works. Then pick one and say why in 2-3 lines, plus a runner-up to test later.
+A hook is weak if it only describes; it must surprise, make them laugh, or trigger a feeling they recognise.
 
 ---
 
@@ -281,4 +297,10 @@ and say so. Never drop a rule silently. House Rules override the general guidanc
 
 Format: `- [YYYY-MM-DD, <reel>] <rule>`
 
-_(none yet: first experiment pending)_
+- [2026-12-11, brand-signup] Hooks: show the enemy, don't describe the situation. Frame 0 is a recognisable everyday
+  pain object (generic popup, error, form, notification), readable in under a second without reading. Descriptive
+  sentence hooks ("You just needed ONE PDF merged.") were rejected.
+- [2026-12-11, brand-signup] Always offer ≥5 hooks across families, at least one visual pattern-break, each with
+  frame 0 + voice + why. A first round of 3 descriptive hooks was rejected as "not good".
+- [2026-12-11, brand-signup] Briefs, pain lines and takeaways are written in English (voice and on-screen language is English).
+- [2026-12-11, brand-signup] Any "fake" UI used as a villain (popups, forms) is plain and unbranded, never a look-alike of a real company.

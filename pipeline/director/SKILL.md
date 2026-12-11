@@ -34,7 +34,7 @@ You don't animate first and think later. You decide, then build, then judge your
 | 2 | **Angle + hook** | 3 hook options, one picked, with reason |
 | 3 | **Script** | Voice script with word count and target duration |
 | 4 | **Beat sheet** | Shot-by-shot table (section 6) |
-| 5 | **Style frames** | 4-6 stills at key moments, checked against section 11 |
+| 5 | **Style frames** | One still per main shot (10-15 for 40 s), contact sheet, editor approves before voice/motion |
 | 6 | **Timing pass** | Every beat locked to the voice's word timestamps |
 | 7 | **Render** | Full video + sound mix |
 | 8 | **Director's review** | Scorecard (section 12). Below the bar → fix and re-render |
@@ -328,6 +328,33 @@ The render kit lives in the boringtools-media repo under `pipeline/` (read `pipe
   | "Not this" | `strike()` |
 - Growth rules from the routine (mirror angle, hook families, two-exit close) sit on top of this skill; where they conflict, they win.
   Exception set by the editor: the series ident runs ~2 s (G4 said ~1.2 s) so the box can open properly.
+
+---
+
+## 14b. Approved shot library (editor-approved 11 Dec 2026)
+
+Reference frames: `pipeline/director/reels/brand-passwords-frames/` (contact sheet `00_contact_sheet.jpg`), built by
+`pipeline/director/reels/brand_passwords_frames.py`. Reuse these patterns before inventing new ones:
+
+| Pattern | Use it for | How (kit) | Ref |
+|---|---|---|---|
+| **Hero stat** | Hook number | `hero_number()`: centre-vertex box (~1.3 s), slot count from 0, one-line label, small source tag; villain objects blurred behind | 01, 06 |
+| **Serif emphasis** | Re-hook question | Sentence line in Inter Bold, the key word alone on the next line in `SERIF_I`, accent, ~4× bigger | 02 |
+| **Series ident** | After the hook | `series_card.series_scene()` | 03 |
+| **Object mirror** | The viewer's situation | Simple drawn objects (PDF icons, +), one short line under | 04 |
+| **Villain stack** | The pain | Plain unbranded popups dropping and stacking, one line "sign up → verify → OTP" | 05 |
+| **Shatter turn** | The turn | Villains flying out blurred, big Black line ("Skip all that.") | 07 |
+| **Lift + click** | Pointing at real UI | Screenshot dimmed, the key element lifted out magnified with shadow, cursor click | 08 |
+| **Action + main button** | What you do | 2-line verb list (ink / accent), ONE gradient button, cursor click | 09 |
+| **Framed word** | Payoff word ("Done.") | Guide box ~1.7× word width, one supporting line under | 10 |
+| **Highlighter proof** | Quoting the tool's real text | Claim in 2 lines, real crop of the sentence, `marker()` swipe | 11 |
+| **Unframed number** | Secondary numbers | `hero_number(framed=False)` | 12 |
+| **Proof grid** | "Same for these" | 2×2 identical cards, real result crops fitted with equal padding, bold names under | 13 |
+| **Strike + answer** | "No X" | `strike()` on the grey word, object falling away, answer in big Black | 14 |
+| **End card** | Close | Wordmark (ink + accent), "free · no signup", gradient URL button + cursor; separate share block at the bottom with icon and serif callback | 15 |
+
+Workflow note: after the beat sheet, build these style frames (step 5) and get the editor's OK on the sheet **before**
+generating the voice or rendering motion.
 
 ---
 

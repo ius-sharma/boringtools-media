@@ -59,6 +59,36 @@
    "made": "2026-12-09T12:33:45+05:30",
    "hook_family": "number-first",
    "angle": "70 kg on Earth vs Moon/Jupiter"
+  },
+  {
+   "name": "wordcount",
+   "file": "q/2026-12-13-1230-wordcount.mp4",
+   "url": "https://raw.githubusercontent.com/ius-sharma/boringtools-media/main/q/2026-12-13-1230-wordcount.mp4",
+   "caption": "Don't open a blank doc just to count your words.\n\n1,500 words due at midnight, and you check the count every two lines. Paste it in once: words, characters and sentences, instantly. It runs in your browser.\n\nWord Counter on BoringTools.\nFree, no signup. Link in bio, or boringtoolsai.com\n\nSend this to someone who is like this. If this is you, welcome.\n\n#wordcounter #assignments #essaywriting #collegelife #studentsofindia #deadline #freetools #boringtools",
+   "due": "2026-12-13T12:30:00+05:30",
+   "made": "2026-12-12T09:31:54+05:30",
+   "hook_family": "negative-command",
+   "angle": "student who opens a blank doc just to count words"
+  },
+  {
+   "name": "playlist",
+   "file": "q/2026-12-13-1800-playlist.mp4",
+   "url": "https://raw.githubusercontent.com/ius-sharma/boringtools-media/main/q/2026-12-13-1800-playlist.mp4",
+   "caption": "There's a rare breed of student who saves every playlist and never gets past video 3.\n\nPaste the playlist into Playlist IQ. It adds up the total hours at 1x, 1.25x, 1.5x, 1.75x and 2x, and builds a daily study plan.\n\nPlaylist IQ on BoringTools.\nFree, no signup. Link in bio, or boringtoolsai.com\n\nSend this to someone who is like this. If this is you, welcome.\n\n#youtubeplaylist #studyplan #codinglife #btech #studentsofindia #examseason #freetools #boringtools",
+   "due": "2026-12-13T18:00:00+05:30",
+   "made": "2026-12-12T09:31:54+05:30",
+   "hook_family": "rare-breed",
+   "angle": "student who saves every playlist, never past video 3"
+  },
+  {
+   "name": "cgpa",
+   "file": "q/2026-12-13-2130-cgpa.mp4",
+   "url": "https://raw.githubusercontent.com/ius-sharma/boringtools-media/main/q/2026-12-13-2130-cgpa.mp4",
+   "caption": "Toppers do the CGPA maths. The rest of us say \"next sem, for sure.\"\n\nAt 7.50 after 4 of 8 sems and aiming for 8.50? You'd need a 9.50 SGPA in every sem that's left. The CGPA Target Planner shows you before results do.\n\nCGPA Target Planner on BoringTools.\nFree, no signup. Link in bio, or boringtoolsai.com\n\nSend this to your next-sem friend. If this is you, welcome.\n\n#cgpa #engineeringstudents #btech #collegelife #studentsofindia #semesterexams #freetools #boringtools",
+   "due": "2026-12-13T21:30:00+05:30",
+   "made": "2026-12-12T09:31:54+05:30",
+   "hook_family": "contrast-pair",
+   "angle": "\"next sem for sure\" student vs toppers who do the CGPA maths"
   }
  ]
 }

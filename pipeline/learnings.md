@@ -23,3 +23,22 @@
   Every tool with a screenshot except CGPA was used or queued in the last 7 days, so Word Counter and Playlist IQ were picked without screenshots;
   their reels show only facts quoted from the live pages (labels, speeds, "Runs in browser"), no invented UI values. Taking screenshots of more tools would widen choice.
 - Voice: routine voice NFG5qt843uXKj4pFvR7C (Adam Stone) used as the routine specifies, although the director skill notes the editor preferred Sloane for the brand-passwords reel.
+
+## 2026-12-12 (deeper look, on Ayush's ask "improve more")
+Source: Buffer per-post metrics (views, reach, averageTimeWatched, shares, saves, comments), 17 posts 12 Nov - 10 Dec.
+- **Retention is the bottleneck.** Dec reels are 17-20 s long; people watch 2-8 s on average (CGPA 2.1 s of 19.8 = 11%, QR 2.3 s = 12%,
+  Freelance 4.0 s = 23%, Handwriting 5.4 s = 28%, Attendance 7.0 s = 36%). Most viewers leave before the tool appears (~8 s).
+  -> Show the tool / result inside the first 3 s, and test 12-15 s cuts.
+- **Feeling hooks beat number hooks so far.** Number-first Dec reels: 19, 50, 2, 28, 2 views (median 19 = 0.51x).
+  Relatable/feeling hooks: "Focus shouldn't feel like a struggle" 447 (11.9x), "Most online tools ask for a signup" 318 (8.5x),
+  "Hate your handwriting? Same." 120 (3.2x, still growing). Small sample, but consistent with the mirror angle (G1).
+- **Posting time.** The two biggest posts went out at ~8:40-9:00 AM IST (14-15 Nov). All Dec reels went out at ~7:35 PM IST
+  (median 19 views). Not proven (hook differs too), but 12:30 / 6:00 / 9:30 PM has never had a morning test. -> try one ~9 AM slot.
+- **Two reels got almost no distribution** (QR 8 Dec and Planets 9 Dec: 2 views, reach 2), not just a weak hook. Same pipeline
+  as the others, so likely the account/Instagram held them back (possible causes: posting twice in 3.5 h on 8 Dec, or early-account limits).
+  -> keep a gap of 4 h+ between posts and watch reach on the first 3-per-day days.
+- **Almost no shares/saves/comments** (best: Freelance 2 shares; max 2 comments). The two-exit close (G3) is the right fix; check
+  share counts on the 12-13 Dec reels first.
+- **Gap:** nothing posted 11-12 Dec morning because the queue was never scheduled in Buffer (no routine reads queue.json; see below).
+- Scheduling: Buffer refused upload_asset today ("connector requires additional permissions"), so the moved reels could not be
+  scheduled from here. Buffer must be reconnected with write access.

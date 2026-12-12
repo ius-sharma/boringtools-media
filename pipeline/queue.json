@@ -8,7 +8,9 @@
    "due": "2026-12-12T15:30:00+05:30",
    "made": "2026-12-12T09:31:54+05:30",
    "hook_family": "negative-command",
-   "angle": "student who opens a blank doc just to count words"
+   "angle": "student who opens a blank doc just to count words",
+   "buffer_post_id": "6b1d1179e4127730e150df83",
+   "scheduled": true
   },
   {
    "name": "playlist",
@@ -18,7 +20,9 @@
    "due": "2026-12-12T18:00:00+05:30",
    "made": "2026-12-12T09:31:54+05:30",
    "hook_family": "rare-breed",
-   "angle": "student who saves every playlist, never past video 3"
+   "angle": "student who saves every playlist, never past video 3",
+   "buffer_post_id": "6b1d11796424bceeb20a7ab7",
+   "scheduled": true
   },
   {
    "name": "cgpa",
@@ -28,7 +32,9 @@
    "due": "2026-12-12T21:30:00+05:30",
    "made": "2026-12-12T09:31:54+05:30",
    "hook_family": "contrast-pair",
-   "angle": "\"next sem for sure\" student vs toppers who do the CGPA maths"
+   "angle": "\"next sem for sure\" student vs toppers who do the CGPA maths",
+   "buffer_post_id": "6b1d117aeb81417f37fd46df",
+   "scheduled": true
   },
   {
    "name": "image",
@@ -38,7 +44,9 @@
    "due": "2026-12-13T12:30:00+05:30",
    "made": "2026-12-09T12:33:45+05:30",
    "hook_family": "number-first",
-   "angle": "12 MB photo, form says 2 MB"
+   "angle": "12 MB photo, form says 2 MB",
+   "buffer_post_id": "6b1d117abc9ba00e32593abd",
+   "scheduled": true
   },
   {
    "name": "pdf",
@@ -48,7 +56,9 @@
    "due": "2026-12-13T18:00:00+05:30",
    "made": "2026-12-09T12:33:45+05:30",
    "hook_family": "number-first",
-   "angle": "PDFs never leave your laptop"
+   "angle": "PDFs never leave your laptop",
+   "buffer_post_id": "6b1d117a669944ad5fc4cd4f",
+   "scheduled": true
   },
   {
    "name": "planets2",

@@ -14,12 +14,12 @@ date,slot,name,tool,angle,hook_family,hook_line,views,reach,shares,saves,median_
 2026-12-08,23:00,attendance,Attendance Calculator,how many lectures you can still skip,number-first,44 lectures. That's how many you can still skip and stay at 75%.,28,19,0,0,0.75,posted
 2026-12-09,19:30,planets,Weight on Other Planets,"70 kg on Earth, 11.6 on the Moon",number-first,Weigh 70 kg on Earth? On the Moon you'd weigh 11.6,2,2,0,0,0.05,posted
 2026-12-10,19:30,handwriting,Text to Handwriting,hates own handwriting,question,Hate your handwriting? Same.,120,103,0,1,3.20,"posted (<48h at 12 Dec 09:16 IST, multiple provisional)"
-2026-12-11,12:30,gst,GST Calculator,bill grows after 18% GST,number-first,"₹1,180. That's what a ₹1,000 bill becomes after 18% GST.",,,,,,queued (not in Buffer at 12 Dec 09:16 IST)
-2026-12-11,18:00,pomodoro,Pomodoro Timer,only need to focus 25 minutes,number-first,25 minutes. That's all you have to focus for.,,,,,,queued (not in Buffer at 12 Dec 09:16 IST)
-2026-12-11,21:30,invoice,Invoice Generator,freelancer making invoices,number-first,1 minute. That's all a proper invoice should take.,,,,,,queued (not in Buffer at 12 Dec 09:16 IST)
-2026-12-12,12:30,image,Image Compressor,"12 MB photo, form says 2 MB",number-first,12 MB photo. The form says 2 MB max.,,,,,,queued
-2026-12-12,18:00,pdf,PDF Merger,PDFs never leave your laptop,number-first,Zero uploads. Your PDFs never leave your laptop.,,,,,,queued
-2026-12-12,21:30,planets2,Weight on Other Planets,70 kg on Earth vs Moon/Jupiter,number-first,"70 kg on Earth? On the Moon you'd weigh just 11.6. On Jupiter, almost 177.",,,,,,queued
-2026-12-13,12:30,wordcount,Word Counter,student who opens a blank doc just to count words,negative-command,Don't open a blank doc just to count your words.,,,,,,queued
-2026-12-13,18:00,playlist,Playlist IQ,"student who saves every playlist, never past video 3",rare-breed,There's a rare breed of student who saves every playlist and never gets past video three.,,,,,,queued
-2026-12-13,21:30,cgpa,CGPA Target Planner,"""next sem for sure"" student vs toppers who do the CGPA maths",contrast-pair,"Toppers do the CGPA maths. The rest of us say, next sem for sure.",,,,,,queued
+2026-12-12,15:30,wordcount,Word Counter,student who opens a blank doc just to count words,negative-command,Don't open a blank doc just to count your words.,,,,,,queued (moved 12 Dec on Ayush's request)
+2026-12-12,18:00,playlist,Playlist IQ,"student who saves every playlist, never past video 3",rare-breed,There's a rare breed of student who saves every playlist and never gets past video three.,,,,,,queued (moved 12 Dec on Ayush's request)
+2026-12-12,21:30,cgpa,CGPA Target Planner,"""next sem for sure"" student vs toppers who do the CGPA maths",contrast-pair,"Toppers do the CGPA maths. The rest of us say, next sem for sure.",,,,,,queued (moved 12 Dec on Ayush's request)
+2026-12-13,12:30,image,Image Compressor,"12 MB photo, form says 2 MB",number-first,12 MB photo. The form says 2 MB max.,,,,,,queued (moved 12 Dec on Ayush's request)
+2026-12-13,18:00,pdf,PDF Merger,PDFs never leave your laptop,number-first,Zero uploads. Your PDFs never leave your laptop.,,,,,,queued (moved 12 Dec on Ayush's request)
+2026-12-13,21:30,planets2,Weight on Other Planets,70 kg on Earth vs Moon/Jupiter,number-first,"70 kg on Earth? On the Moon you'd weigh just 11.6. On Jupiter, almost 177.",,,,,,queued (moved 12 Dec on Ayush's request)
+2026-12-14,12:30,gst,GST Calculator,bill grows after 18% GST,number-first,"₹1,180. That's what a ₹1,000 bill becomes after 18% GST.",,,,,,queued (moved 12 Dec on Ayush's request)
+2026-12-14,18:00,pomodoro,Pomodoro Timer,only need to focus 25 minutes,number-first,25 minutes. That's all you have to focus for.,,,,,,queued (moved 12 Dec on Ayush's request)
+2026-12-14,21:30,invoice,Invoice Generator,freelancer making invoices,number-first,1 minute. That's all a proper invoice should take.,,,,,,queued (moved 12 Dec on Ayush's request)

@@ -42,3 +42,17 @@ Source: Buffer per-post metrics (views, reach, averageTimeWatched, shares, saves
 - **Gap:** nothing posted 11-12 Dec morning because the queue was never scheduled in Buffer (no routine reads queue.json; see below).
 - Scheduling: Buffer refused upload_asset today ("connector requires additional permissions"), so the moved reels could not be
   scheduled from here. Buffer must be reconnected with write access.
+
+## 2026-12-13 (run 09:16 IST, Sunday)
+- Data: Buffer, Instagram channel, sent posts 13 Nov to 13 Dec. 14 reels at least 48 h old -> median views = **37.5**
+  (values: 2, 2, 8, 19, 28, 28, 29, 46, 50, 98, 121, 127, 318, 447). Audio Cutter (12 Nov) has left the 30-day window; carousels excluded. Windsor not used.
+- Last 7 days as multiple of median: cgpa (6 Dec) 0.51x, freelance 1.33x, qr 0.05x, attendance 0.75x, planets 0.05x, handwriting 3.23x (121 views, now final),
+  and the first new-voice/mirror reels (12 Dec, under 24 h, provisional): wordcount 4 views 0.11x, playlist 27 views 0.72x, cgpa contrast-pair 28 views 0.75x.
+- Retention: the 12 Dec new-voice reels ran 22.5-24.1 s (longer than the old 17-20 s). Average watch: wordcount 8.65 s (36%), playlist 6.73 s (30%), cgpa 2.54 s (11%).
+  Confirms V1: new reels must be 13-16 s with the result on screen by 3 s.
+- Wordcount (15:30) got reach 3, the third near-zero-distribution post (after QR 8 Dec and Planets 9 Dec). Cause unknown; keep watching reach.
+- G5 remakes: **none** (no reel at 5x = 187.5 views within 7 days). G5 cuts: **none yet** (nothing has 2 weeks of data; number-first cut check due 20 Dec, its median so far 0.51x over 5 reels).
+- G6 milestone: not due.
+- Spacing: the already-queued 13 and 14 Dec reels at 18:00 and 21:30 are 3.5 h apart (under V5's 4 h). V2 says queued reels stay as they are, so they were scheduled at their queue times; flagged to Ayush.
+- Buffer: scheduled planets2 (13 Dec 21:30), gst (14 Dec 12:30), pomodoro (14 Dec 18:00). Invoice (14 Dec 21:30) waits: 5 Instagram posts are now scheduled.
+- Nothing made today: the first open day (15 Dec) is not today or tomorrow. ElevenLabs: 4,912 characters left.

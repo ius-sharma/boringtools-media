@@ -68,7 +68,9 @@
    "due": "2026-12-13T21:30:00+05:30",
    "made": "2026-12-09T12:33:45+05:30",
    "hook_family": "number-first",
-   "angle": "70 kg on Earth vs Moon/Jupiter"
+   "angle": "70 kg on Earth vs Moon/Jupiter",
+   "scheduled": true,
+   "buffer_post_id": "6b1e155d5764005428543136"
   },
   {
    "name": "gst",
@@ -78,7 +80,9 @@
    "due": "2026-12-14T12:30:00+05:30",
    "made": "2026-12-09T12:33:45+05:30",
    "hook_family": "number-first",
-   "angle": "bill grows after 18% GST"
+   "angle": "bill grows after 18% GST",
+   "scheduled": true,
+   "buffer_post_id": "6b1e155e2efac0defcf432f8"
   },
   {
    "name": "pomodoro",
@@ -88,7 +92,9 @@
    "due": "2026-12-14T18:00:00+05:30",
    "made": "2026-12-09T12:33:45+05:30",
    "hook_family": "number-first",
-   "angle": "only need to focus 25 minutes"
+   "angle": "only need to focus 25 minutes",
+   "scheduled": true,
+   "buffer_post_id": "6b1e155ebee0e9daaeb9f661"
   },
   {
    "name": "invoice",

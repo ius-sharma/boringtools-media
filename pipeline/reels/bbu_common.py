@@ -25,11 +25,13 @@ class Words:
         return s.w[-1][2]
 
 
-def end_scene(T, tool, kick_t, brand_t, free_t, signup_t, send_words, callback, cb_t, if_t, welcome_t):
+def end_scene(T, tool, kick_t, brand_t, free_t, signup_t, send_words, callback, cb_t, if_t, welcome_t, if_words=None, tool_size=64):
     """Two-exit close (G3): tool name, BoringTools wordmark, free · no signup, URL button + click,
-    then a separate share block: "Send this to someone" / serif callback / "If this is you, welcome."."""
+    then a separate share block: "Send this to someone" / serif callback / "If this is you, welcome.".
+    if_words: optional [(word, t)] replacing "If this is you," (e.g. "If it's you," or Hinglish "Agar ye tum ho,");
+    the line and "welcome." are then centred together."""
     def s_end(t, L):
-        swords(L, [(tool, kick_t)], t, 540, 400, 64, color=INK2)
+        swords(L, [(tool, kick_t)], t, 540, 400, tool_size, color=INK2)
         w1 = text_w("Boring", "InterDisplay-Black.otf", 130); w2 = text_w("Tools", "InterDisplay-Black.otf", 130)
         x0 = 540 - (w1 + w2) / 2
         p = eo(prog(t, brand_t, brand_t + 0.45))
@@ -55,10 +57,19 @@ def end_scene(T, tool, kick_t, brand_t, free_t, signup_t, send_words, callback, 
         c = eo(prog(t, cb_t, cb_t + 0.5))
         if c > 0:
             stext(L, callback, 540, 1300 + (1 - c) * 20, 80, ACCENT, SERIF_I, sh_opacity=0.3, alpha=c, blur=(1 - c) * 10)
-        swords(L, [("If", if_t), ("this", if_t + 0.12), ("is", if_t + 0.24), ("you,", if_t + 0.36)], t, 430, 1440, 54, color=INK2)
+        if if_words is None:
+            swords(L, [("If", if_t), ("this", if_t + 0.12), ("is", if_t + 0.24), ("you,", if_t + 0.36)], t, 430, 1440, 54, color=INK2)
+            wx = 735
+        else:
+            ws = [text_w(w, "InterDisplay-Bold.otf", 54) for w, _ in if_words]
+            lw = sum(ws) + 54 * 0.28 * (len(ws) - 1)
+            ww = text_w("welcome.", SERIF_I, 66)
+            x0 = 540 - (lw + 24 + ww) / 2
+            swords(L, if_words, t, x0 + lw / 2, 1440, 54, color=INK2)
+            wx = x0 + lw + 24 + ww / 2
         d = eo(prog(t, welcome_t, welcome_t + 0.45))
         if d > 0:
-            stext(L, "welcome.", 735, 1440 + (1 - d) * 16, 66, ACCENT, SERIF_I, sh_opacity=0.3, alpha=d, blur=(1 - d) * 10)
+            stext(L, "welcome.", wx, 1440 + (1 - d) * 16, 66, ACCENT, SERIF_I, sh_opacity=0.3, alpha=d, blur=(1 - d) * 10)
     return s_end
 
 

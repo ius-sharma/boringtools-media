@@ -56,3 +56,21 @@ Source: Buffer per-post metrics (views, reach, averageTimeWatched, shares, saves
 - Spacing: the already-queued 13 and 14 Dec reels at 18:00 and 21:30 are 3.5 h apart (under V5's 4 h). V2 says queued reels stay as they are, so they were scheduled at their queue times; flagged to Ayush.
 - Buffer: scheduled planets2 (13 Dec 21:30), gst (14 Dec 12:30), pomodoro (14 Dec 18:00). Invoice (14 Dec 21:30) waits: 5 Instagram posts are now scheduled.
 - Nothing made today: the first open day (15 Dec) is not today or tomorrow. ElevenLabs: 4,912 characters left.
+
+## 2026-12-14 (run 09:16 IST)
+- Data: Buffer, Instagram channel, sent posts 14 Nov to 14 Dec. 12 reels at least 48 h old -> median views = **48**
+  (values: 2, 2, 8, 19, 28, 46, 50, 98, 121, 127, 319, 448). The 13 Nov posts left the window; carousels (5 Dec, 7 Dec) excluded. Windsor not used.
+- Last 7 days as multiple of median: freelance (7 Dec) 1.04x, qr 0.04x, attendance 0.58x, planets 0.04x, handwriting 2.52x (121, final);
+  provisional (<48 h): wordcount 57 views 1.19x (grew from 4 to 57 overnight), playlist 30 0.63x, cgpa contrast-pair 40 0.83x,
+  image 28 0.58x, pdf 3 0.06x, planets2 0 views 0.00x (posted 21:32, under 12 h old).
+- Near-zero distribution keeps showing up: pdf (13 Dec 18:01, reach 3) and planets2 (13 Dec 21:32, reach 0, under 12 h) join QR (8 Dec) and Planets (9 Dec).
+  Weight on Other Planets has now gone near zero twice (2 and 0 views); if planets2 is still under 0.5x on 16 Dec, drop the topic (G5 formal cut check needs 2 weeks: 23 Dec).
+- Retention: 12-13 Dec reels (18-24 s): wordcount 6.0 s, playlist 6.55 s, cgpa 2.56 s, image 3.98 s, pdf 3.32 s average watch. Same picture as 13 Dec; V1 stands.
+- G5 remakes: **none** (5x = 240 views; best in 7 days is handwriting 121 = 2.52x). G5 cuts: **none yet** (no format has 2 weeks of data;
+  number-first check on 20 Dec, its median so far 0.51x over 8 reels). G6 milestone: not due.
+- V5 spacing: invoice (14 Dec) moved 21:30 -> 22:00 so it is 4 h after pomodoro (18:00); file renamed to q/2026-12-14-2200-invoice.mp4.
+- 15 Dec reels (first growth-v2 batch): nosignup 09:00 (V3 remake, remake-contrarian-flip, english), freelance2 14:00 (question, **hinglish**, V4 block 15-17 Dec),
+  focus 19:30 (V3 remake of "Focus shouldn't feel like a struggle", remake-feeling-statement, english). Both V3 remakes are now done. No number-first hook.
+- Voice length: the Adam Stone voice reads ~14 characters/s, so 240-256 character scripts came out at 17.8-18.6 s. Sped up 1.18x (nosignup, freelance2)
+  and 1.2x (focus) with ffmpeg atempo to land at 15.8-16.3 s. Next scripts: aim for ~200 characters to stay inside 13-16 s without speed-up.
+- bbu_common.end_scene got optional if_words (e.g. "If it's you," / "Agar ye tum ho,") and tool_size; old reels unchanged.

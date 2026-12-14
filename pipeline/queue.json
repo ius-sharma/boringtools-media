@@ -68,7 +68,9 @@
       "due": "2026-12-14T22:00:00+05:30",
       "made": "2026-12-09T12:33:45+05:30",
       "hook_family": "number-first",
-      "angle": "freelancer making invoices"
+      "angle": "freelancer making invoices",
+      "scheduled": true,
+      "buffer_post_id": "6b1f68c65f81751efe483cd3"
     },
     {
       "name": "nosignup",
@@ -79,7 +81,9 @@
       "made": "2026-12-14T09:25:28+05:30",
       "hook_family": "remake-contrarian-flip",
       "angle": "person who closes the tab the second a signup box pops up",
-      "lang": "english"
+      "lang": "english",
+      "scheduled": true,
+      "buffer_post_id": "6b1f68d85764005428b9daa9"
     },
     {
       "name": "freelance2",
@@ -90,7 +94,9 @@
       "made": "2026-12-14T09:25:28+05:30",
       "hook_family": "question",
       "angle": "freelancer who says yes when the client says \"budget tight hai\"",
-      "lang": "hinglish"
+      "lang": "hinglish",
+      "scheduled": true,
+      "buffer_post_id": "6b1f68d94e5641fbcc00b3a9"
     },
     {
       "name": "focus",

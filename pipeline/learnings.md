@@ -74,3 +74,5 @@ Source: Buffer per-post metrics (views, reach, averageTimeWatched, shares, saves
 - Voice length: the Adam Stone voice reads ~14 characters/s, so 240-256 character scripts came out at 17.8-18.6 s. Sped up 1.18x (nosignup, freelance2)
   and 1.2x (focus) with ffmpeg atempo to land at 15.8-16.3 s. Next scripts: aim for ~200 characters to stay inside 13-16 s without speed-up.
 - bbu_common.end_scene got optional if_words (e.g. "If it's you," / "Agar ye tum ho,") and tool_size; old reels unchanged.
+- Buffer: scheduled invoice (14 Dec 22:00), nosignup (15 Dec 09:00), freelance2 (15 Dec 14:00). 5 Instagram posts now scheduled, so focus (15 Dec 19:30) waits for the next run.
+  ElevenLabs after this run: about 3,850 characters left.

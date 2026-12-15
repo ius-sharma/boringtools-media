@@ -84,7 +84,9 @@
       "made": "2026-12-15T09:45:00+05:30",
       "hook_family": "rare-breed",
       "angle": "student who bunks all sem and still lands on exactly 75%",
-      "lang": "english"
+      "lang": "english",
+      "scheduled": true,
+      "buffer_post_id": "6b20bca5832793e4d40ea3f1"
     },
     {
       "name": "qr2",
@@ -95,7 +97,9 @@
       "made": "2026-12-15T09:45:00+05:30",
       "hook_family": "negative-command",
       "angle": "person who prints a QR they screenshotted from WhatsApp, and nobody can scan it",
-      "lang": "english"
+      "lang": "english",
+      "scheduled": true,
+      "buffer_post_id": "6b20bca5861d5eba49f9ff5d"
     }
   ]
 }

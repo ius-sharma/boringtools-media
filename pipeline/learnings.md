@@ -76,3 +76,21 @@ Source: Buffer per-post metrics (views, reach, averageTimeWatched, shares, saves
 - bbu_common.end_scene got optional if_words (e.g. "If it's you," / "Agar ye tum ho,") and tool_size; old reels unchanged.
 - Buffer: scheduled invoice (14 Dec 22:00), nosignup (15 Dec 09:00), freelance2 (15 Dec 14:00). 5 Instagram posts now scheduled, so focus (15 Dec 19:30) waits for the next run.
   ElevenLabs after this run: about 3,850 characters left.
+
+## 2026-12-15 (run 09:16 IST)
+- Data: Buffer, Instagram channel, sent posts 15 Nov to 15 Dec. 14 reels at least 48 h old -> median views = **43**
+  (values: 2, 2, 8, 19, 28, 30, 40, 46, 50, 57, 98, 121, 127, 322). Pomodoro 14 Nov (448) left the window; carousels (5 Dec, 7 Dec) excluded. Windsor not used.
+- Last 7 days as multiple of median: qr (8 Dec) 0.05x, attendance 0.65x, planets 0.05x, handwriting 2.81x, wordcount 1.33x, playlist 0.70x, cgpa contrast-pair 0.93x;
+  provisional (<48 h): image 29 = 0.67x, pdf 4 = 0.09x, planets2 21 = 0.49x, gst 1 = 0.02x (reach 0), pomodoro 2 = 0.05x, invoice 0 (reach 0). nosignup (09:01 today) has no metrics yet.
+- **All three 14 Dec reels got almost no distribution** (gst ~26 h old: 1 view, reach 0; pomodoro 2; invoice 0). That is the 5th-7th near-zero post and the first full day of them.
+  All three were number-first hooks from the old batch, but reach 0 after a day points more at the account being held back than at the hook. Flagged to Ayush; watch the 15 Dec (feeling hooks) reach before drawing conclusions.
+- Retention: 13-14 Dec reels (16-22 s): image 4.06 s, pdf 2.65 s, pomodoro 1.46 s, gst 0 s. Still well under 5 s; V1 stands.
+- G5 remakes: **none** (5x = 215 views; best in 7 days handwriting 121 = 2.81x). G5 cuts: **none yet** (number-first check due 20 Dec: its Dec median is now ~0.05-0.6x over 11 reels, very likely cut then).
+  Weight on Other Planets: planets2 is 0.49x (21 views) at ~41 h, under the 0.5x bar set on 14 Dec -> drop that topic from new ideas (formal G5 cut check 23 Dec). G6 milestone: not due.
+- 16 Dec reels: attendance2 09:00 (rare-breed, english), qr2 14:00 (negative-command, english). Both feeling hooks, real numbers only from the screenshots.
+  V4: the 15-17 Dec block already has its Hinglish reel (freelance2).
+- **16 Dec 19:30 left empty on purpose.** Only Attendance and QR have screenshots and were not posted in the last 7 days; the shell can't reach www.boringtoolsai.com (proxy 403),
+  and WebFetch of the live tool pages needs a permission no one was there to give, so no third tool had real facts to show. Fix: add boringtoolsai.com to the allowed domains,
+  or add screenshots of more tools (e.g. Subscription Tracker, Typing Speed Tester, Should I Reply?, Discount/Percentage Calculator) to pipeline/screenshots/.
+- Voices: ~245-255 character scripts ran 17.6-18.1 s; sped up 1.15x (qr2) / 1.18x (attendance2) to 15.3-15.4 s, reels 16.0-16.1 s. ElevenLabs after this run: about 3,390 characters left.
+- Buffer: scheduled focus (15 Dec 19:30); attendance2 (16 Dec 09:00) and qr2 (16 Dec 14:00) scheduled after push (see queue.json).

@@ -1,42 +1,6 @@
 {
   "reels": [
     {
-      "name": "image",
-      "file": "q/2026-12-13-1230-image.mp4",
-      "url": "https://raw.githubusercontent.com/ius-sharma/boringtools-media/main/q/2026-12-13-1230-image.mp4",
-      "caption": "12 MB photo. The form says 2 MB max.\n\nDrop it into the Image Compressor, set the max size and quality, and download a lighter one. It keeps the aspect ratio, and JPEG or WebP save the most.\n\nImage Compressor on BoringTools.\nFree, no signup. Link in bio, or boringtoolsai.com\n\nWhich form made you compress a photo last? Admission, job or exam?\n\n#imagecompressor #compressimage #onlineforms #studentsofindia #jobapplication #photoediting #freetools #boringtools",
-      "due": "2026-12-13T12:30:00+05:30",
-      "made": "2026-12-09T12:33:45+05:30",
-      "hook_family": "number-first",
-      "angle": "12 MB photo, form says 2 MB",
-      "buffer_post_id": "6b1d117abc9ba00e32593abd",
-      "scheduled": true
-    },
-    {
-      "name": "pdf",
-      "file": "q/2026-12-13-1800-pdf.mp4",
-      "url": "https://raw.githubusercontent.com/ius-sharma/boringtools-media/main/q/2026-12-13-1800-pdf.mp4",
-      "caption": "Zero uploads. Your PDFs never leave your laptop.\n\nMerge files, delete pages, rotate them and drag to reorder, all inside your browser. Then export one clean PDF.\n\nPDF Merger on BoringTools.\nFree, no signup. Link in bio, or boringtoolsai.com\n\nWhat do you merge PDFs for the most? Assignments, forms or work docs?\n\n#pdf #pdfmerger #mergepdf #assignments #studentsofindia #productivity #freetools #boringtools",
-      "due": "2026-12-13T18:00:00+05:30",
-      "made": "2026-12-09T12:33:45+05:30",
-      "hook_family": "number-first",
-      "angle": "PDFs never leave your laptop",
-      "buffer_post_id": "6b1d117a669944ad5fc4cd4f",
-      "scheduled": true
-    },
-    {
-      "name": "planets2",
-      "file": "q/2026-12-13-2130-planets2.mp4",
-      "url": "https://raw.githubusercontent.com/ius-sharma/boringtools-media/main/q/2026-12-13-2130-planets2.mp4",
-      "caption": "70 kg on Earth? On the Moon you'd weigh just 11.6. On Jupiter, almost 177.\n\nYour mass stays the same everywhere. It's gravity that changes.\n\nTry your own weight on the Weight on Other Planets tool.\nFree, no signup. Link in bio, or boringtoolsai.com\n\nWhich planet would you move to for the lowest number? 😄\n\n#space #planets #physics #sciencefacts #funfacts #studentlife #freetools #boringtools",
-      "due": "2026-12-13T21:30:00+05:30",
-      "made": "2026-12-09T12:33:45+05:30",
-      "hook_family": "number-first",
-      "angle": "70 kg on Earth vs Moon/Jupiter",
-      "scheduled": true,
-      "buffer_post_id": "6b1e155d5764005428543136"
-    },
-    {
       "name": "gst",
       "file": "q/2026-12-14-1230-gst.mp4",
       "url": "https://raw.githubusercontent.com/ius-sharma/boringtools-media/main/q/2026-12-14-1230-gst.mp4",
@@ -107,6 +71,30 @@
       "made": "2026-12-14T09:25:28+05:30",
       "hook_family": "remake-feeling-statement",
       "angle": "student who plans 3 hours and studies 20 minutes",
+      "lang": "english",
+      "scheduled": true,
+      "buffer_post_id": "6b20bb27832793e4d40dc462"
+    },
+    {
+      "name": "attendance2",
+      "file": "q/2026-12-16-0900-attendance2.mp4",
+      "url": "https://raw.githubusercontent.com/ius-sharma/boringtools-media/main/q/2026-12-16-0900-attendance2.mp4",
+      "caption": "There's a rare breed who bunks all sem and still lands on exactly 75%.\n\nThey're not lucky. They know the number: 176 classes, 132 needed, 44 they can still skip.\n\nAttendance Calculator on BoringTools.\nFree, no signup. Link in bio, or boringtoolsai.com\n\nSend this to someone who is like this. If this is you, welcome.\n\n#attendance #75percent #collegelife #engineeringstudents #btech #studentsofindia #freetools #boringtools",
+      "due": "2026-12-16T09:00:00+05:30",
+      "made": "2026-12-15T09:45:00+05:30",
+      "hook_family": "rare-breed",
+      "angle": "student who bunks all sem and still lands on exactly 75%",
+      "lang": "english"
+    },
+    {
+      "name": "qr2",
+      "file": "q/2026-12-16-1400-qr2.mp4",
+      "url": "https://raw.githubusercontent.com/ius-sharma/boringtools-media/main/q/2026-12-16-1400-qr2.mp4",
+      "caption": "Don't print the QR you screenshotted from WhatsApp.\n\nBlurry QR on the counter, nobody can scan it. Make a fresh one and download it in 1024px HD or 4K Print. It runs 100% in your browser.\n\nQR Code Generator on BoringTools.\nFree, no signup. Link in bio, or boringtoolsai.com\n\nSend this to someone who is like this. If this is you, welcome.\n\n#qrcode #qrcodegenerator #smallbusiness #shopowners #localbusiness #printing #freetools #boringtools",
+      "due": "2026-12-16T14:00:00+05:30",
+      "made": "2026-12-15T09:45:00+05:30",
+      "hook_family": "negative-command",
+      "angle": "person who prints a QR they screenshotted from WhatsApp, and nobody can scan it",
       "lang": "english"
     }
   ]

@@ -1,2 +1,10 @@
 __pycache__/
 *.pyc
+# render intermediates (final reels live in q/)
+pipeline/reels/v_*.mp4
+pipeline/reels/mix_*.wav
+pipeline/reels/bed_*.wav
+pipeline/reels/st_*.jpg
+pipeline/reels/chk*.jpg
+pipeline/reels/attendance2.mp4
+pipeline/reels/qr2.mp4

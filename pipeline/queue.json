@@ -1,55 +1,6 @@
 {
   "reels": [
     {
-      "name": "gst",
-      "file": "q/2026-12-14-1230-gst.mp4",
-      "url": "https://raw.githubusercontent.com/ius-sharma/boringtools-media/main/q/2026-12-14-1230-gst.mp4",
-      "caption": "₹1,180. That's what a ₹1,000 bill becomes after 18% GST.\n\nThe GST alone is ₹180. Already have a total that includes GST? Switch the toggle and it splits it back for you. Or pick 5%, 12% or 28%.\n\nGST Calculator on BoringTools.\nFree, no signup. Link in bio, or boringtoolsai.com\n\nWhat's the last bill where the GST surprised you?\n\n#gst #gstcalculator #smallbusiness #freelancersindia #invoice #studentsofindia #freetools #boringtools",
-      "due": "2026-12-14T12:30:00+05:30",
-      "made": "2026-12-09T12:33:45+05:30",
-      "hook_family": "number-first",
-      "angle": "bill grows after 18% GST",
-      "scheduled": true,
-      "buffer_post_id": "6b1e155e2efac0defcf432f8"
-    },
-    {
-      "name": "pomodoro",
-      "file": "q/2026-12-14-1800-pomodoro.mp4",
-      "url": "https://raw.githubusercontent.com/ius-sharma/boringtools-media/main/q/2026-12-14-1800-pomodoro.mp4",
-      "caption": "25 minutes. That's all you have to focus for.\n\nThen a 5 minute break. After 4 rounds, take a long one. The Pomodoro Timer runs the rounds for you and keeps your daily streak going.\n\nPomodoro Timer on BoringTools.\nFree, no signup. Link in bio, or boringtoolsai.com\n\nHow many rounds can you do before checking your phone?\n\n#pomodoro #studytips #studywithme #examseason #productivity #btech #studentlife #freetools #boringtools",
-      "due": "2026-12-14T18:00:00+05:30",
-      "made": "2026-12-09T12:33:45+05:30",
-      "hook_family": "number-first",
-      "angle": "only need to focus 25 minutes",
-      "scheduled": true,
-      "buffer_post_id": "6b1e155ebee0e9daaeb9f661"
-    },
-    {
-      "name": "invoice",
-      "file": "q/2026-12-14-2200-invoice.mp4",
-      "url": "https://raw.githubusercontent.com/ius-sharma/boringtools-media/main/q/2026-12-14-2200-invoice.mp4",
-      "caption": "1 minute. That's all a proper invoice should take.\n\nAdd your client, items, quantity and tax, and the totals do themselves. Download a clean PDF or print it. Nothing gets sent to a server.\n\nInvoice Generator on BoringTools.\nFree, no signup. Link in bio, or boringtoolsai.com\n\nFreelancers, how are you making invoices right now?\n\n#invoice #freelancer #freelancersindia #smallbusiness #clientwork #designers #freetools #boringtools",
-      "due": "2026-12-14T22:00:00+05:30",
-      "made": "2026-12-09T12:33:45+05:30",
-      "hook_family": "number-first",
-      "angle": "freelancer making invoices",
-      "scheduled": true,
-      "buffer_post_id": "6b1f68c65f81751efe483cd3"
-    },
-    {
-      "name": "nosignup",
-      "file": "q/2026-12-15-0900-nosignup.mp4",
-      "url": "https://raw.githubusercontent.com/ius-sharma/boringtools-media/main/q/2026-12-15-0900-nosignup.mp4",
-      "caption": "Most free tools aren't free. They want your email first.\n\nClose the tab the second a signup box pops up? Same. BoringTools tools just open and work.\n\nEvery tool on BoringTools.\nFree, no signup. Link in bio, or boringtoolsai.com\n\nSend this to someone who is like this. If this is you, welcome.\n\n#freetoolsonline #nosignup #studentlife #productivity #webtools #studentsofindia #freetools #boringtools",
-      "due": "2026-12-15T09:00:00+05:30",
-      "made": "2026-12-14T09:25:28+05:30",
-      "hook_family": "remake-contrarian-flip",
-      "angle": "person who closes the tab the second a signup box pops up",
-      "lang": "english",
-      "scheduled": true,
-      "buffer_post_id": "6b1f68d85764005428b9daa9"
-    },
-    {
       "name": "freelance2",
       "file": "q/2026-12-15-1400-freelance2.mp4",
       "url": "https://raw.githubusercontent.com/ius-sharma/boringtools-media/main/q/2026-12-15-1400-freelance2.mp4",
@@ -100,6 +51,17 @@
       "lang": "english",
       "scheduled": true,
       "buffer_post_id": "6b20bca5861d5eba49f9ff5d"
+    },
+    {
+      "name": "capsule",
+      "file": "q/2026-12-16-1930-capsule.mp4",
+      "url": "https://raw.githubusercontent.com/ius-sharma/boringtools-media/main/q/2026-12-16-1930-capsule.mp4",
+      "caption": "Every December: new me. Every January: same me.\n\nThis year, skip the resolution list. Write a note to future you and lock it, for up to 10 years. It stays on your device.\n\nDigital Time Capsule on BoringTools.\nFree, no signup. Link in bio, or boringtoolsai.com\n\nSend this to someone who is like this. If this is you, welcome.\n\n#newyear #newyearnewme #resolutions #futureself #selfgrowth #journaling #freetools #boringtools",
+      "due": "2026-12-16T19:30:00+05:30",
+      "made": "2026-12-16T09:26:42+05:30",
+      "hook_family": "contrast-pair",
+      "angle": "person who says 'new me' every December and is the same me every January",
+      "lang": "english"
     }
   ]
 }

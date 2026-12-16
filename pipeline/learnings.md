@@ -94,3 +94,18 @@ Source: Buffer per-post metrics (views, reach, averageTimeWatched, shares, saves
   or add screenshots of more tools (e.g. Subscription Tracker, Typing Speed Tester, Should I Reply?, Discount/Percentage Calculator) to pipeline/screenshots/.
 - Voices: ~245-255 character scripts ran 17.6-18.1 s; sped up 1.15x (qr2) / 1.18x (attendance2) to 15.3-15.4 s, reels 16.0-16.1 s. ElevenLabs after this run: about 3,390 characters left.
 - Buffer: scheduled focus (15 Dec 19:30); attendance2 (16 Dec 09:00) and qr2 (16 Dec 14:00) scheduled after push (see queue.json).
+
+## 2026-12-16 (run 09:16 IST)
+- Data: Buffer, Instagram channel, sent posts 16 Nov to 16 Dec. 16 reels at least 48 h old -> median views = **29.5**
+  (values: 2, 2, 5, 8, 19, 21, 28, 29, 30, 40, 46, 50, 57, 98, 121, 127). Nosignup-nov (15 Nov, 322) left the window, so the median fell from 43; carousels (5 Dec, 7 Dec) excluded. Windsor not used.
+- Last 7 days as multiple of median: handwriting 4.10x (121), wordcount 1.93x, playlist 1.02x, cgpa contrast-pair 1.36x, image 0.98x, pdf 0.17x, planets2 0.71x;
+  provisional (<48 h): gst 0.14x (4), pomodoro 0.27x (8), invoice 0.07x (2), nosignup 0.00x (0 views, reach 0, ~24 h), freelance2 (hinglish) 0.44x (13), focus 0.24x (7, ~13 h). attendance2 (09:01 today) no metrics yet.
+- **The 15 Dec feeling-hook reels did not escape the low-distribution pattern**: nosignup (V3 remake of the 322-view hook, 9 AM slot) 0 views/reach 0 after a day; freelance2 13, focus 7.
+  So since 13 Dec almost every post is near zero whatever the hook or slot (8 of the last 9 under 0.5x). That points at account-level distribution, not the hook alone. Flagged to Ayush.
+- Retention (reels now 15.8-16.7 s): freelance2 2.82 s, focus 2.86 s, pomodoro 3.61 s, invoice 3.54 s, gst 1.1 s. Shorter reels did not lift average watch yet (too few viewers to tell).
+- G5 remakes: **none** (5x = 147.5 views; best in 7 days handwriting 121 = 4.10x). G5 cuts: **none yet** (number-first check 20 Dec, planets 23 Dec). G6 milestone: not due.
+- 16 Dec 19:30 filled: capsule (Digital Time Capsule, contrast-pair, english), seasonal mirror "Every December: new me. Every January: same me."
+  No screenshot; facts from the live page (WebSearch -> www.boringtoolsai.com/digital-time-capsule): "Lock Capsule" button, unlock presets 1 month to 10 years,
+  "Runs in browser. Data stays on your device." The card on screen is a generic mock with only those labels. Fetching via a WebSearch result link worked without a permission prompt.
+  Other tools found on the live site for future runs: Age Difference Calculator, Text Formatter, Text to Morse Code, JSON Formatter, Geography Quiz.
+- Voice: 225 characters ran 17.8 s raw (12.6 chars/s); sped up 1.15x to 15.5 s, reel 16.2 s. Next time aim for ~195 characters.

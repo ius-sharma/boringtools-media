@@ -109,3 +109,4 @@ Source: Buffer per-post metrics (views, reach, averageTimeWatched, shares, saves
   "Runs in browser. Data stays on your device." The card on screen is a generic mock with only those labels. Fetching via a WebSearch result link worked without a permission prompt.
   Other tools found on the live site for future runs: Age Difference Calculator, Text Formatter, Text to Morse Code, JSON Formatter, Geography Quiz.
 - Voice: 225 characters ran 17.8 s raw (12.6 chars/s); sped up 1.15x to 15.5 s, reel 16.2 s. Next time aim for ~195 characters.
+- Buffer: scheduled capsule (16 Dec 19:30). 2 Instagram posts now scheduled (qr2, capsule). ElevenLabs after this run: about 2,870 characters left.

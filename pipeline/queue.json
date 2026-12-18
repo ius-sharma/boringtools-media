@@ -9,7 +9,9 @@
       "made": "2026-12-18T09:22:21+05:30",
       "hook_family": "question",
       "angle": "student who can't read their own notes (G5 variation of 'Hate your handwriting? Same.')",
-      "lang": "english"
+      "lang": "english",
+      "scheduled": true,
+      "buffer_post_id": "6b24ae18fe56bf747ce74c0f"
     },
     {
       "name": "handwriting3",
@@ -20,7 +22,9 @@
       "made": "2026-12-18T09:22:21+05:30",
       "hook_family": "question",
       "angle": "student embarrassed by their handwriting (G5 variation, Hinglish)",
-      "lang": "hinglish"
+      "lang": "hinglish",
+      "scheduled": true,
+      "buffer_post_id": "6b24ae181944729d88a8c56f"
     }
   ]
 }

@@ -110,3 +110,22 @@ Source: Buffer per-post metrics (views, reach, averageTimeWatched, shares, saves
   Other tools found on the live site for future runs: Age Difference Calculator, Text Formatter, Text to Morse Code, JSON Formatter, Geography Quiz.
 - Voice: 225 characters ran 17.8 s raw (12.6 chars/s); sped up 1.15x to 15.5 s, reel 16.2 s. Next time aim for ~195 characters.
 - Buffer: scheduled capsule (16 Dec 19:30). 2 Instagram posts now scheduled (qr2, capsule). ElevenLabs after this run: about 2,870 characters left.
+
+## 2026-12-18 (run 09:16 IST)
+- No run on 17 Dec (last commit 16 Dec), so 17 Dec had no reels and 18 Dec 09:00 had already passed. Nothing in the queue was due-but-unscheduled, so nothing to move.
+- Data: Buffer, Instagram channel, sent posts 18 Nov to 18 Dec. 21 reels at least 48 h old -> median views = **21**
+  (values: 0, 2, 2, 2, 4, 5, 8, 9, 17, 19, 21, 28, 29, 30, 40, 46, 50, 57, 89, 98, 121). Image-nov (17 Nov) left the window; carousels (5 Dec, 7 Dec) excluded. Windsor not used.
+  The median keeps falling (48 -> 43 -> 29.5 -> 21) because most posts since 13 Dec get near-zero reach, so "x median" now flatters older reels.
+- Multiples: handwriting 5.76x (121), attendance2 **4.24x (89 views, reach 83, ~48 h)**, wordcount 2.71x, freelance 2.38x, cgpa contrast-pair 1.90x, playlist 1.43x, image 1.38x, attendance 1.33x,
+  planets2 1.00x, cgpa 0.90x, freelance2 (hinglish) 0.81x, focus 0.43x, pomodoro 0.38x, pdf 0.24x, gst 0.19x, invoice 0.10x, qr 0.10x, planets 0.10x, nosignup 0.00x;
+  provisional (<48 h): qr2 0.29x (6), capsule 0.00x (0 views, reach 0 after ~38 h).
+- attendance2 (rare-breed, 9 AM slot) is the first post since 12 Dec to break out of near-zero reach. Average watch 4.34 s of 16.0 s (27%); qr2 4.83 s of 16.1 s. Better than the 2.4-2.9 s of 15 Dec, still well under half.
+  If attendance2 reaches 105 views (5x) by 23 Dec, it gets a G5 Part 2 (rare-breed, attendance).
+- **G5 remake: handwriting** ("Hate your handwriting? Same.", question family, 10 Dec). Its 121 views came inside its first 7 days and are 5.76x today's median (5x = 105).
+  Borderline: it was 2.5-4.1x of the higher medians on 12-16 Dec, and it crossed 5x only because the median fell. Applied the rule as written, and it is also the best pipeline reel.
+  -> 18 Dec: handwriting2 14:00 (english, "Can't read your own notes? Same.") and handwriting3 19:30 (**hinglish**, "Apni handwriting se sharam aati hai? Same."), same tool, same family, same day:
+  a clean English vs Hinglish comparison. Both question family. V4 18-20 Dec block is covered by handwriting3.
+- G5 cuts: **none yet**. Number-first check is due 20 Dec (2 weeks since 6 Dec): its reels are 0.10-2.38x, median ~0.38x over 12 reels, so it will very likely be cut then.
+- G6 milestone: **due** (handwriting at 5x+). Not made today because both open slots went to G5 variations (higher priority). Next run: one short reel sharing the real result
+  (121 views on "Hate your handwriting? Same.") and asking people to comment a situation they want covered.
+- Voices: 213 / 225 characters ran 15.4 s / 17.0 s raw; sped up 1.05x / 1.12x -> reels 15.5 s / 15.9 s. ElevenLabs after this run: about 2,186 characters left (enough for ~9 more voices).

@@ -129,3 +129,23 @@ Source: Buffer per-post metrics (views, reach, averageTimeWatched, shares, saves
 - G6 milestone: **due** (handwriting at 5x+). Not made today because both open slots went to G5 variations (higher priority). Next run: one short reel sharing the real result
   (121 views on "Hate your handwriting? Same.") and asking people to comment a situation they want covered.
 - Voices: 213 / 225 characters ran 15.4 s / 17.0 s raw; sped up 1.05x / 1.12x -> reels 15.5 s / 15.9 s. ElevenLabs after this run: about 2,186 characters left (enough for ~9 more voices).
+
+## 2026-12-19 (run 09:16 IST)
+- Data: Buffer, Instagram channel, sent posts 19 Nov to 19 Dec. 23 reels at least 48 h old -> median views = **19**
+  (values: 0, 0, 2, 2, 2, 4, 5, 6, 8, 9, 17, 19, 21, 28, 29, 30, 40, 46, 50, 57, 89, 98, 121). Carousels (5 Dec, 7 Dec) excluded. Windsor not used.
+- Multiples: handwriting 6.37x, qr-nov 5.16x, attendance2 4.68x (89, now final, below 5x = 95), wordcount 3.00x, freelance 2.63x, bgremove-nov 2.42x, cgpa contrast-pair 2.11x,
+  playlist 1.58x, image 1.53x, attendance 1.47x, planets2 1.11x, cgpa 1.00x, freelance2 (hinglish) 0.89x, focus 0.47x, pomodoro 0.42x, qr2 0.32x, pdf 0.26x, gst 0.21x,
+  invoice/qr/planets 0.11x, nosignup/capsule 0.00x. Provisional (<48 h): **handwriting2 116 views, reach 82, in ~19 h = 6.11x**; handwriting3 (hinglish, 19:30) 5 views = 0.26x at ~14 h.
+- **G5 remake: handwriting2** ("Can't read your own notes? Same.", question family, 2 PM slot) is at 6.1x within 7 days. -> handwriting4 today 14:00 ("Hiding your notes from friends? Same."),
+  same tool, same family. One more variation is due by 25 Dec. Text to Handwriting is now the only topic that reliably gets reach (121, 116).
+- Hinglish vs English, same tool/family/day: handwriting2 (english, 14:00) 116 vs handwriting3 (hinglish, 19:30) 5. Slot differs too, so not clean yet; recheck on 20 Dec.
+  Hinglish so far: freelance2 0.89x, handwriting3 0.26x provisional.
+- Retention: handwriting2 3.96 s of 15.5 s (26%); handwriting3 7.53 s (few viewers); attendance2 4.34 s. Still under 5 s.
+- G5 cuts: **none yet** (number-first formal check 20 Dec; planets 23 Dec). G6 milestone: **made today** (milestone 19:30, family "milestone-question"): real result only,
+  "Hate your handwriting? Same." 121 views = top reel of the last 30 days. It is NOT the all-time top (Nov pomodoro 448, nosignup 322), so the voice line "Our most-watched reel?"
+  is qualified on screen with "(this month)" / "121 views · top this month" and in the caption. The comment box is an empty mock that types "your situation"; no invented comments.
+  If people comment situations, Ayush can pass them on as new ideas (Buffer can't read comments).
+- Build note: Words() matches case-insensitively, so "Paste your text," made T("Text") hit the wrong word; handwriting4 uses T("Text", 2) (audio_bbu4._hw got text_n).
+- Voices: 225 / 247 characters ran 15.8 s / 17.0 s raw; sped up 1.05x / 1.12x -> reels 15.7 s / 16.0 s. ElevenLabs after this run: about 1,727 characters left
+  (below ~1,500 the routine stops making new voices; that is ~1 more day of 2 reels or less). Credits reset on the next monthly cycle.
+- No reels for 19 Dec 09:00 (slot had passed when the run started). Nothing was due-but-unscheduled in the queue.

@@ -149,3 +149,4 @@ Source: Buffer per-post metrics (views, reach, averageTimeWatched, shares, saves
 - Voices: 225 / 247 characters ran 15.8 s / 17.0 s raw; sped up 1.05x / 1.12x -> reels 15.7 s / 16.0 s. ElevenLabs after this run: about 1,727 characters left
   (below ~1,500 the routine stops making new voices; that is ~1 more day of 2 reels or less). Credits reset on the next monthly cycle.
 - No reels for 19 Dec 09:00 (slot had passed when the run started). Nothing was due-but-unscheduled in the queue.
+- Buffer: scheduled handwriting4 (19 Dec 14:00) and milestone (19 Dec 19:30). 2 Instagram posts now scheduled.

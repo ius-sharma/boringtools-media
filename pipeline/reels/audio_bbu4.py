@@ -20,6 +20,7 @@ def _hw(name, tool_word, tool2_first, send_word, cb_word, text_n=1):
 def handwriting2(): return _hw("handwriting2", "Type", "get", "Send", "like")
 def handwriting3(): return _hw("handwriting3", "Bas", "neat", "Ye", "jo")
 def handwriting4(): return _hw("handwriting4", "Paste", "get", "Send", "like", text_n=2)   # 19 Dec: "text," precedes "Text to Handwriting"
+def handwriting5(): return _hw("handwriting5", "Bas", "neat", "Ye", "jo")    # 20 Dec hinglish G5 variation
 
 
 

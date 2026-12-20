@@ -150,3 +150,23 @@ Source: Buffer per-post metrics (views, reach, averageTimeWatched, shares, saves
   (below ~1,500 the routine stops making new voices; that is ~1 more day of 2 reels or less). Credits reset on the next monthly cycle.
 - No reels for 19 Dec 09:00 (slot had passed when the run started). Nothing was due-but-unscheduled in the queue.
 - Buffer: scheduled handwriting4 (19 Dec 14:00) and milestone (19 Dec 19:30). 2 Instagram posts now scheduled.
+
+## 2026-12-20 (run 09:16 IST, Sunday)
+- Data: Buffer, Instagram channel, sent posts 20 Nov to 20 Dec. 22 reels at least 48 h old -> median views = **18**
+  (values: 0, 0, 2, 2, 2, 4, 5, 6, 8, 9, 17, 19, 21, 28, 29, 30, 40, 50, 57, 89, 98, 121). Bgremove-nov (19 Nov) left the window; carousels (5 Dec, 7 Dec) excluded. Windsor not used.
+- Provisional (<48 h): **handwriting3 (hinglish) 119 views, reach 99, 1 share, 1 save = 6.61x** (was 5 views at ~14 h on 19 Dec: it took off on day 2);
+  handwriting2 117 = 6.50x; **handwriting4 114 views in ~25 h = 6.33x**; milestone (19 Dec 19:30) no metrics yet.
+  Text to Handwriting is now 4 for 4 above 100 views (121, 117, 119, 114). Every other reel since 12 Dec except attendance2 (89) is under 60.
+- Hinglish vs English, same tool/family: handwriting3 (hinglish, 19:30) 119 vs handwriting2 (english, 14:00) 117 and handwriting4 (english) 114. No penalty for Hinglish;
+  the 19 Dec "5 vs 116" gap was just timing. Hinglish overall: freelance2 0.94x, handwriting3 6.61x.
+- Retention (reels ~15.5-16 s): handwriting3 4.56 s, handwriting4 4.24 s, handwriting2 3.92 s average watch (25-29%). Unchanged; hooks bring views, retention still ~4 s.
+- **G5 cut: number-first hooks are stopped** (2-week check, 6-20 Dec). 11 number-first reels: 19, 50, 2, 28, 2, 29, 5, 21, 4, 8, 2 views -> family median 8 = 0.44x median (18).
+  A few single reels were above 1x (freelance 2.78x, image 1.61x, attendance 1.56x), but the format as a whole stayed under 1x for two weeks. No new number-first hooks.
+- G5 remakes: handwriting3 and handwriting4 are both 5x+ within 7 days -> more variations, same family (question + "Same."). Made today: **handwriting5** 14:00, hinglish,
+  "Apna likha khud nahi padh paate? Same." (variation of handwriting3). One English variation of handwriting4 is still due by 26 Dec.
+  Weight on Other Planets cut check stays on 23 Dec (already dropped from new ideas on 15 Dec).
+- G6 milestone: the milestone reel went out 19 Dec; no new one due (no follower data; the next spike reel is the same handwriting series).
+- **20 Dec 19:30 left empty**: ElevenLabs had 1,525 characters at the start; the handwriting5 voice (234 characters) was billed 117 credits, leaving **1,408** (< 1,500 floor),
+  so no second voice was generated. Credits reset 30 Dec 2026 15:14 IST. Note: voices now cost ~0.5 credit per character, so 1,408 credits is ~12 voices if the floor were lowered.
+  20 Dec 09:00 had already passed when the run started.
+- Voice: 234 characters ran 16.27 s raw; sped up 1.07x -> 15.2 s voice, reel 15.95 s.

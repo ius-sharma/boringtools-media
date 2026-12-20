@@ -35,7 +35,9 @@
       "made": "2026-12-20T09:19:55+05:30",
       "hook_family": "question",
       "angle": "student who can't read their own handwriting the night before the exam (G5 variation of handwriting3, hinglish)",
-      "lang": "hinglish"
+      "lang": "hinglish",
+      "scheduled": true,
+      "buffer_post_id": "6b275088544619e160de0b00"
     }
   ]
 }

@@ -170,3 +170,4 @@ Source: Buffer per-post metrics (views, reach, averageTimeWatched, shares, saves
   so no second voice was generated. Credits reset 30 Dec 2026 15:14 IST. Note: voices now cost ~0.5 credit per character, so 1,408 credits is ~12 voices if the floor were lowered.
   20 Dec 09:00 had already passed when the run started.
 - Voice: 234 characters ran 16.27 s raw; sped up 1.07x -> 15.2 s voice, reel 15.95 s.
+- Buffer: scheduled handwriting5 (20 Dec 14:00). 1 Instagram post now scheduled; nothing else in the queue was unscheduled.

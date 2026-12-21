@@ -171,3 +171,20 @@ Source: Buffer per-post metrics (views, reach, averageTimeWatched, shares, saves
   20 Dec 09:00 had already passed when the run started.
 - Voice: 234 characters ran 16.27 s raw; sped up 1.07x -> 15.2 s voice, reel 15.95 s.
 - Buffer: scheduled handwriting5 (20 Dec 14:00). 1 Instagram post now scheduled; nothing else in the queue was unscheduled.
+
+## 2026-12-21 (run 09:17 IST)
+- Data: Buffer, Instagram channel, sent posts 21 Nov to 21 Dec. 23 reels at least 48 h old -> median views = **19**
+  (values: 0, 0, 2, 2, 2, 4, 5, 6, 8, 9, 17, 19, 21, 28, 29, 30, 40, 50, 57, 89, 117, 119, 121). Qr-nov (20 Nov) left the window; carousels (5 Dec, 7 Dec) excluded. Windsor not used.
+- Multiples: handwriting 6.37x, handwriting3 (hinglish) 6.26x, handwriting2 6.16x, attendance2 4.68x, wordcount 3.00x, freelance 2.63x, cgpa contrast-pair 2.11x, playlist 1.58x, image 1.53x,
+  attendance 1.47x, planets2 1.11x, cgpa 1.00x, freelance2 0.89x, focus 0.47x, pomodoro 0.42x, qr2 0.32x, pdf 0.26x, gst 0.21x, invoice/qr/planets 0.11x, nosignup/capsule 0.00x.
+  Provisional (<48 h): **handwriting5 (hinglish) 122 views, reach 99 in ~25 h = 6.42x**; handwriting4 115 = 6.05x; milestone 113 views, reach 102 = 5.95x.
+  Text to Handwriting is now 6 for 6 at 113-122 views (incl. the milestone reel). Nothing else since 12 Dec passed 89.
+- Hinglish vs English: handwriting5 (hinglish) 122 and handwriting3 (hinglish) 119 vs handwriting2/4 (english) 117/115. Hinglish is level or slightly ahead on the same topic.
+- Retention: handwriting5 4.34 s of 15.9 s (27%), milestone 3.47 s of 16.0 s (22%). Same ~4 s ceiling; no decision changes.
+- G5 remakes: the handwriting series stays 5x+ (handwriting5, handwriting4, milestone all ~6x within 7 days). More question-family "Same." variations are due
+  (one English variation of handwriting4 by 26 Dec), but **none made today: no ElevenLabs credits** (see below). G5 cuts: none new (planets check 23 Dec).
+- G6 milestone: not due again (the 19 Dec milestone covered the handwriting spike; no follower data).
+- **21 Dec 14:00 and 19:30 left empty**: ElevenLabs shows 29,714 / 30,919 used = **1,205 credits left** (< 1,500 floor), down from 1,408 at the end of the 20 Dec run
+  (about 200 credits were used outside this routine). Credits reset 30 Dec 2026 ~15:14 IST. 21 Dec 09:00 had already passed when the run started.
+  Unless credits are added or the floor is lowered, no new reels until the reset. At ~0.5 credit per character a 230-character voice costs ~115, so 1,205 covers ~10 voices.
+- Queue clean-up: removed handwriting4 (19 Dec 14:00) and milestone (19 Dec 19:30), both sent. Nothing due-but-unscheduled. Buffer: nothing new to schedule.

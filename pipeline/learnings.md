@@ -188,3 +188,16 @@ Source: Buffer per-post metrics (views, reach, averageTimeWatched, shares, saves
   (about 200 credits were used outside this routine). Credits reset 30 Dec 2026 ~15:14 IST. 21 Dec 09:00 had already passed when the run started.
   Unless credits are added or the floor is lowered, no new reels until the reset. At ~0.5 credit per character a 230-character voice costs ~115, so 1,205 covers ~10 voices.
 - Queue clean-up: removed handwriting4 (19 Dec 14:00) and milestone (19 Dec 19:30), both sent. Nothing due-but-unscheduled. Buffer: nothing new to schedule.
+
+## 2026-12-22 (run 09:17 IST)
+- Data: Buffer, Instagram channel, sent posts 22 Nov to 22 Dec. 25 reels at least 48 h old -> median views = **21**
+  (values: 0, 0, 2, 2, 2, 4, 5, 6, 8, 9, 17, 19, 21, 28, 29, 30, 40, 50, 57, 89, 114, 115, 117, 119, 121). Handwriting4 and milestone joined the 48 h set; carousels excluded. Windsor not used.
+- Multiples: handwriting 5.76x, handwriting3 (hinglish) 5.67x, handwriting2 5.57x, handwriting4 5.48x, milestone 5.43x, attendance2 4.24x, wordcount 2.71x, freelance 2.38x, cgpa contrast-pair 1.90x,
+  playlist 1.43x, image 1.38x, attendance 1.33x, planets2 1.00x, cgpa 0.90x, freelance2 0.81x, focus 0.43x, pomodoro 0.38x, qr2 0.29x, pdf 0.24x, gst 0.19x, invoice/qr/planets 0.10x, nosignup/capsule 0.00x.
+  Provisional (<48 h): handwriting5 (hinglish) 122 views, reach 99 = 5.81x. Text to Handwriting is 7 for 7 at 114-122 views; views have plateaued there (each reel stops ~115-120).
+- Retention: unchanged (~3.5-4.6 s average watch on ~16 s reels). No decision changes.
+- G5 remakes: series still 5x+; one English question-family "Same." variation of handwriting4 is still due (by 26 Dec) but cannot be voiced (below). G5 cuts: none new (planets check 23 Dec).
+  G6 milestone: not due (no new spike above the series level; no follower data).
+- **No reels for 22 or 23 Dec**: ElevenLabs still 29,714 / 30,919 used = **1,205 credits left** (< 1,500 floor), unchanged since 21 Dec. Credits reset 30 Dec 2026 ~15:14 IST.
+  22 Dec 09:00 had already passed when the run started. The feed has had no new reel since 20 Dec 14:00.
+- Queue clean-up: removed handwriting5 (20 Dec 14:00, sent). Queue is now empty. Buffer: nothing to schedule.

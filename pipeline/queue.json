@@ -1,17 +1,3 @@
 {
-  "reels": [
-    {
-      "name": "handwriting5",
-      "file": "q/2026-12-20-1400-handwriting5.mp4",
-      "url": "https://raw.githubusercontent.com/ius-sharma/boringtools-media/main/q/2026-12-20-1400-handwriting5.mp4",
-      "caption": "Apna likha khud nahi padh paate? Same.\n\nExam se ek raat pehle notes kholo aur apni hi handwriting samajh na aaye. Bas text type karo, neat handwritten page ready. PNG, JPG ya PDF mein download karo.\n\nText to Handwriting BoringTools pe.\nFree, no signup. Link in bio, ya boringtoolsai.com\n\nYe us dost ko bhejo jo aisa hai. Agar ye tum ho, welcome.\n\n#handwriting #studentlife #notes #examseason #collegelife #indianstudents #freetools #boringtools",
-      "due": "2026-12-20T14:00:00+05:30",
-      "made": "2026-12-20T09:19:55+05:30",
-      "hook_family": "question",
-      "angle": "student who can't read their own handwriting the night before the exam (G5 variation of handwriting3, hinglish)",
-      "lang": "hinglish",
-      "scheduled": true,
-      "buffer_post_id": "6b275088544619e160de0b00"
-    }
-  ]
+  "reels": []
 }

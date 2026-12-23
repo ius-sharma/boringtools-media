@@ -8,29 +8,29 @@ date,slot,name,tool,angle,hook_family,hook_line,views,reach,shares,saves,median_
 2026-11-17,22:04,image-nov,Image Compressor,"form says max 200 KB, photo is 4 MB",legacy,"Form says max 200 KB, but your photo is 4 MB?",127,113,0,1,6.05,posted (outside 30-day window)
 2026-11-19,17:27,bgremove-nov,Background Remover,need to remove a photo background,legacy,Need to remove a photo background?,46,41,1,0,2.42,posted
 2026-11-20,16:30,qr-nov,QR Code Generator,free QR code expired in 7 days,legacy,"Made a ""free"" QR code and it expired in 7 days?",98,88,0,1,5.44,posted
-2026-12-06,19:30,cgpa,CGPA Target Planner,"CGPA 7.5, wants 8.5 by the end",number-first,CGPA 7.5 after 4 sems and you want 8.5 at the end?,19,13,0,0,0.90,posted
-2026-12-07,19:30,freelance,Freelancer Pricing Calculator,client offers 25k for a web app,number-first,"A client offers ₹25,000 for a web app. Do you take it?",50,42,2,0,2.38,posted
-2026-12-08,19:30,qr,QR Code Generator,"printed 500 flyers, QR broke",number-first,Printed 500 flyers last month and the QR code...,2,2,0,0,0.10,posted
-2026-12-08,23:00,attendance,Attendance Calculator,how many lectures you can still skip,number-first,44 lectures. That's how many you can still skip and stay at 75%.,28,19,0,0,1.33,posted
-2026-12-09,19:30,planets,Weight on Other Planets,"70 kg on Earth, 11.6 on the Moon",number-first,Weigh 70 kg on Earth? On the Moon you'd weigh 11.6,2,2,0,0,0.10,posted
-2026-12-10,19:30,handwriting,Text to Handwriting,hates own handwriting,question,Hate your handwriting? Same.,121,103,0,1,5.76,posted
-2026-12-12,15:30,wordcount,Word Counter,student who opens a blank doc just to count words,negative-command,Don't open a blank doc just to count your words.,57,50,0,0,2.71,posted
-2026-12-12,18:00,playlist,Playlist IQ,"student who saves every playlist, never past video 3",rare-breed,There's a rare breed of student who saves every playlist and never gets past video three.,30,24,0,0,1.43,posted
-2026-12-12,21:30,cgpa,CGPA Target Planner,"""next sem for sure"" student vs toppers who do the CGPA maths",contrast-pair,"Toppers do the CGPA maths. The rest of us say, next sem for sure.",40,35,0,1,1.90,posted
-2026-12-13,12:30,image,Image Compressor,"12 MB photo, form says 2 MB",number-first,12 MB photo. The form says 2 MB max.,29,25,0,0,1.38,posted
-2026-12-13,18:00,pdf,PDF Merger,PDFs never leave your laptop,number-first,Zero uploads. Your PDFs never leave your laptop.,5,5,0,0,0.24,posted
-2026-12-13,21:30,planets2,Weight on Other Planets,70 kg on Earth vs Moon/Jupiter,number-first,"70 kg on Earth? On the Moon you'd weigh just 11.6. On Jupiter, almost 177.",21,18,0,0,1.00,posted
-2026-12-14,12:30,gst,GST Calculator,bill grows after 18% GST,number-first,"₹1,180. That's what a ₹1,000 bill becomes after 18% GST.",4,4,0,0,0.19,posted
-2026-12-14,18:00,pomodoro,Pomodoro Timer,only need to focus 25 minutes,number-first,25 minutes. That's all you have to focus for.,8,7,0,0,0.38,posted
-2026-12-14,22:00,invoice,Invoice Generator,freelancer making invoices,number-first,1 minute. That's all a proper invoice should take.,2,2,0,0,0.10,posted
+2026-12-06,19:30,cgpa,CGPA Target Planner,"CGPA 7.5, wants 8.5 by the end",number-first,CGPA 7.5 after 4 sems and you want 8.5 at the end?,19,13,0,0,0.78,posted
+2026-12-07,19:30,freelance,Freelancer Pricing Calculator,client offers 25k for a web app,number-first,"A client offers ₹25,000 for a web app. Do you take it?",50,42,2,0,2.04,posted
+2026-12-08,19:30,qr,QR Code Generator,"printed 500 flyers, QR broke",number-first,Printed 500 flyers last month and the QR code...,2,2,0,0,0.08,posted
+2026-12-08,23:00,attendance,Attendance Calculator,how many lectures you can still skip,number-first,44 lectures. That's how many you can still skip and stay at 75%.,28,19,0,0,1.14,posted
+2026-12-09,19:30,planets,Weight on Other Planets,"70 kg on Earth, 11.6 on the Moon",number-first,Weigh 70 kg on Earth? On the Moon you'd weigh 11.6,2,2,0,0,0.08,posted
+2026-12-10,19:30,handwriting,Text to Handwriting,hates own handwriting,question,Hate your handwriting? Same.,121,103,0,1,4.94,posted
+2026-12-12,15:30,wordcount,Word Counter,student who opens a blank doc just to count words,negative-command,Don't open a blank doc just to count your words.,57,50,0,0,2.33,posted
+2026-12-12,18:00,playlist,Playlist IQ,"student who saves every playlist, never past video 3",rare-breed,There's a rare breed of student who saves every playlist and never gets past video three.,30,24,0,0,1.22,posted
+2026-12-12,21:30,cgpa,CGPA Target Planner,"""next sem for sure"" student vs toppers who do the CGPA maths",contrast-pair,"Toppers do the CGPA maths. The rest of us say, next sem for sure.",40,35,0,1,1.63,posted
+2026-12-13,12:30,image,Image Compressor,"12 MB photo, form says 2 MB",number-first,12 MB photo. The form says 2 MB max.,29,25,0,0,1.18,posted
+2026-12-13,18:00,pdf,PDF Merger,PDFs never leave your laptop,number-first,Zero uploads. Your PDFs never leave your laptop.,5,5,0,0,0.20,posted
+2026-12-13,21:30,planets2,Weight on Other Planets,70 kg on Earth vs Moon/Jupiter,number-first,"70 kg on Earth? On the Moon you'd weigh just 11.6. On Jupiter, almost 177.",21,18,0,0,0.86,posted
+2026-12-14,12:30,gst,GST Calculator,bill grows after 18% GST,number-first,"₹1,180. That's what a ₹1,000 bill becomes after 18% GST.",4,4,0,0,0.16,posted
+2026-12-14,18:00,pomodoro,Pomodoro Timer,only need to focus 25 minutes,number-first,25 minutes. That's all you have to focus for.,8,7,0,0,0.33,posted
+2026-12-14,22:00,invoice,Invoice Generator,freelancer making invoices,number-first,1 minute. That's all a proper invoice should take.,2,2,0,0,0.08,posted
 2026-12-15,09:00,nosignup,BoringTools (brand),person who closes the tab the second a signup box pops up,remake-contrarian-flip,Most free tools aren't free. They want your email first.,0,0,0,0,0.00,posted
-2026-12-15,14:00,freelance2,Freelancer Pricing Calculator,"freelancer who says yes when the client says ""budget tight hai""",question,"Client bola budget tight hai, aur tumne haan bol diya?",17,15,0,0,0.81,posted (hinglish)
-2026-12-15,19:30,focus,Pomodoro Timer,student who plans 3 hours and studies 20 minutes,remake-feeling-statement,Focus shouldn't feel like a fight.,9,7,0,0,0.43,posted
-2026-12-16,09:00,attendance2,Attendance Calculator,student who bunks all sem and still lands on exactly 75%,rare-breed,There's a rare breed who bunks all sem and lands on exactly 75%.,89,83,0,0,4.24,posted
-2026-12-16,14:00,qr2,QR Code Generator,"person who prints a QR they screenshotted from WhatsApp, and nobody can scan it",negative-command,Don't print the QR you screenshotted from WhatsApp.,6,5,0,0,0.29,posted
+2026-12-15,14:00,freelance2,Freelancer Pricing Calculator,"freelancer who says yes when the client says ""budget tight hai""",question,"Client bola budget tight hai, aur tumne haan bol diya?",17,15,0,0,0.69,posted (hinglish)
+2026-12-15,19:30,focus,Pomodoro Timer,student who plans 3 hours and studies 20 minutes,remake-feeling-statement,Focus shouldn't feel like a fight.,9,7,0,0,0.37,posted
+2026-12-16,09:00,attendance2,Attendance Calculator,student who bunks all sem and still lands on exactly 75%,rare-breed,There's a rare breed who bunks all sem and lands on exactly 75%.,89,83,0,0,3.63,posted
+2026-12-16,14:00,qr2,QR Code Generator,"person who prints a QR they screenshotted from WhatsApp, and nobody can scan it",negative-command,Don't print the QR you screenshotted from WhatsApp.,6,5,0,0,0.24,posted
 2026-12-16,19:30,capsule,Digital Time Capsule,person who says 'new me' every December and is the same me every January,contrast-pair,Every December: new me. Every January: same me.,0,0,0,0,0.00,posted
-2026-12-18,14:00,handwriting2,Text to Handwriting,student who can't read their own notes (G5 variation of handwriting),question,Can't read your own notes? Same.,117,83,0,1,5.57,"posted (english, G5 variation)"
-2026-12-18,19:30,handwriting3,Text to Handwriting,"student embarrassed by their handwriting (G5 variation, hinglish)",question,Apni handwriting se sharam aati hai? Same.,119,99,1,1,5.67,"posted (hinglish, G5 variation)"
-2026-12-19,14:00,handwriting4,Text to Handwriting,student who hides their notes from friends (G5 variation of handwriting2),question,Hiding your notes from friends? Same.,115,92,0,0,5.48,"posted (english, G5 variation)"
-2026-12-19,19:30,milestone,Text to Handwriting,"G6 milestone: most-watched reel (bad handwriting, 121 views), asks viewers to comment their situation",milestone-question,Our most-watched reel? Bad handwriting.,114,103,0,1,5.43,"posted (english, G6 milestone)"
-2026-12-20,14:00,handwriting5,Text to Handwriting,"student who can't read their own handwriting (G5 variation of handwriting3, hinglish)",question,Apna likha khud nahi padh paate? Same.,122,99,0,1,5.81,"posted (hinglish, G5 variation); multiple provisional (<48h at 22 Dec 09:17 IST)"
+2026-12-18,14:00,handwriting2,Text to Handwriting,student who can't read their own notes (G5 variation of handwriting),question,Can't read your own notes? Same.,117,83,0,1,4.78,"posted (english, G5 variation)"
+2026-12-18,19:30,handwriting3,Text to Handwriting,"student embarrassed by their handwriting (G5 variation, hinglish)",question,Apni handwriting se sharam aati hai? Same.,119,99,1,1,4.86,"posted (hinglish, G5 variation)"
+2026-12-19,14:00,handwriting4,Text to Handwriting,student who hides their notes from friends (G5 variation of handwriting2),question,Hiding your notes from friends? Same.,115,92,0,0,4.69,"posted (english, G5 variation)"
+2026-12-19,19:30,milestone,Text to Handwriting,"G6 milestone: most-watched reel (bad handwriting, 121 views), asks viewers to comment their situation",milestone-question,Our most-watched reel? Bad handwriting.,114,103,0,1,4.65,"posted (english, G6 milestone)"
+2026-12-20,14:00,handwriting5,Text to Handwriting,"student who can't read their own handwriting (G5 variation of handwriting3, hinglish)",question,Apna likha khud nahi padh paate? Same.,122,99,0,1,4.98,"posted (hinglish, G5 variation)"

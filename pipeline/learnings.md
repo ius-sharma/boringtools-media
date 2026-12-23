@@ -201,3 +201,19 @@ Source: Buffer per-post metrics (views, reach, averageTimeWatched, shares, saves
 - **No reels for 22 or 23 Dec**: ElevenLabs still 29,714 / 30,919 used = **1,205 credits left** (< 1,500 floor), unchanged since 21 Dec. Credits reset 30 Dec 2026 ~15:14 IST.
   22 Dec 09:00 had already passed when the run started. The feed has had no new reel since 20 Dec 14:00.
 - Queue clean-up: removed handwriting5 (20 Dec 14:00, sent). Queue is now empty. Buffer: nothing to schedule.
+
+## 2026-12-23 (run 09:17 IST)
+- Data: Buffer, Instagram channel, sent posts 23 Nov to 23 Dec. 26 reels at least 48 h old -> median views = **24.5** (even count: 21 and 28 in the middle)
+  (values: 0, 0, 2, 2, 2, 4, 5, 6, 8, 9, 17, 19, 21, 28, 29, 30, 40, 50, 57, 89, 114, 115, 117, 119, 121, 122). Handwriting5 joined the 48 h set; carousels excluded. Windsor not used.
+  No view counts changed since 22 Dec; the median moved only because handwriting5 joined the set.
+- Multiples: handwriting5 (hinglish) 4.98x, handwriting 4.94x, handwriting3 (hinglish) 4.86x, handwriting2 4.78x, handwriting4 4.69x, milestone 4.65x, attendance2 3.63x, wordcount 2.33x,
+  freelance 2.04x, cgpa contrast-pair 1.63x, playlist 1.22x, image 1.18x, attendance 1.14x, planets2 0.86x, cgpa 0.78x, freelance2 0.69x, focus 0.37x, pomodoro 0.33x, qr2 0.24x, pdf 0.20x,
+  gst 0.16x, invoice/qr/planets 0.08x, nosignup/capsule 0.00x.
+- Retention: unchanged (handwriting5 4.34 s of 15.9 s). No decision changes.
+- **G5 cut: Weight on Other Planets is stopped** (2-week check, 9-23 Dec). planets 2 views (0.08x), planets2 21 views (0.86x): both under 1x median for two weeks.
+  It was already dropped from new ideas on 15 Dec; now formally cut.
+- G5 remakes: the handwriting series now reads 4.7-5.0x only because the median rose (24.5); its reels all passed 5x within 7 days of posting, so the owed English
+  question-family "Same." variation of handwriting4 (by 26 Dec) still stands. Not made: no credits (below). G6 milestone: not due.
+- **No reels for 23 Dec**: ElevenLabs 29,911 / 30,919 used = **1,008 credits left** (< 1,500 floor), down from 1,205 yesterday (about 200 used outside this routine again).
+  Credits reset 30 Dec 2026 ~15:14 IST. 23 Dec 09:00 had already passed when the run started. No new reel since 20 Dec 14:00.
+- Queue: empty, nothing to clean or schedule. Buffer: 0 Instagram posts scheduled.

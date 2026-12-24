@@ -217,3 +217,13 @@ Source: Buffer per-post metrics (views, reach, averageTimeWatched, shares, saves
 - **No reels for 23 Dec**: ElevenLabs 29,911 / 30,919 used = **1,008 credits left** (< 1,500 floor), down from 1,205 yesterday (about 200 used outside this routine again).
   Credits reset 30 Dec 2026 ~15:14 IST. 23 Dec 09:00 had already passed when the run started. No new reel since 20 Dec 14:00.
 - Queue: empty, nothing to clean or schedule. Buffer: 0 Instagram posts scheduled.
+
+## 2026-12-24 (run 09:16 IST)
+- Data: Buffer, Instagram channel, sent posts 24 Nov to 24 Dec. 26 reels at least 48 h old -> median views = **24.5** (21 and 28 in the middle)
+  (values: 0, 0, 2, 2, 2, 4, 5, 6, 8, 9, 17, 19, 21, 28, 29, 30, 40, 50, 57, 89, 114, 115, 117, 121, 121, 122). Carousels excluded. Windsor not used.
+  Only change since 23 Dec: handwriting3 (hinglish) 119 -> 121 views, reach 99 -> 100 (now 4.94x). All other counts unchanged.
+- Retention: unchanged. No decision changes.
+- G5: the owed English question-family "Same." variation of handwriting4 (by 26 Dec) still stands but cannot be voiced (below). No new cuts. G6: not due.
+- **No reels for 24 Dec**: ElevenLabs 30,804 / 30,919 used = **115 credits left** (< 1,500 floor), down from 1,008 yesterday (~890 used outside this routine).
+  115 credits is not enough for even one ~230-character voice. Credits reset 30 Dec 2026 ~15:14 IST. 24 Dec 09:00 had already passed. No new reel since 20 Dec 14:00.
+- Queue: empty, nothing to clean or schedule. Buffer: nothing to schedule.
